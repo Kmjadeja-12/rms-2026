@@ -159,7 +159,8 @@
       align-items: center;
       justify-content: space-between;
       gap: 16px;
-      padding: 10px 0;
+      padding-top: 10px;
+      padding-bottom: 10px;
     }
 
     .brand {
@@ -167,6 +168,13 @@
       align-items: center;
       gap: 12px;
       color: var(--color-text);
+      min-width: 0;
+      flex: 0 1 auto;
+    }
+
+    .header-inner > nav {
+      display: flex;
+      align-items: center;
       flex-shrink: 0;
     }
 
@@ -188,6 +196,7 @@
     .brand-text {
       display: flex;
       flex-direction: column;
+      min-width: 0;
     }
 
     .brand-title {
@@ -205,14 +214,17 @@
 
     .nav-toggle {
       display: none;
+      width: 42px;
+      height: 42px;
       background: var(--color-surface);
       border: 1px solid var(--color-border);
       border-radius: var(--radius-sm);
-      padding: 8px 10px;
+      padding: 0;
       cursor: pointer;
       color: var(--color-primary-dark);
       align-items: center;
       justify-content: center;
+      flex-shrink: 0;
     }
 
     .nav-links {
@@ -780,6 +792,7 @@
       width: 100%;
       height: 100%;
       object-fit: cover;
+      object-position: center top;
     }
 
     .expert-initials {
@@ -1111,6 +1124,12 @@
     }
 
     @media (max-width: 720px) {
+      .hero {
+        padding: 20px 0 36px;
+      }
+      .section {
+        padding: 44px 0;
+      }
       .js .nav-toggle {
         display: inline-flex;
       }
@@ -1121,18 +1140,29 @@
         left: 0;
         right: 0;
         background: #ffffff;
+        border-top: 1px solid var(--color-border);
         border-bottom: 1px solid var(--color-border);
         box-shadow: var(--shadow-md);
         flex-direction: column;
         align-items: stretch;
         padding: 10px 20px 16px;
         gap: 4px;
+        z-index: 99;
       }
       .js .nav-links.is-open {
         display: flex;
       }
+      .js .nav-links a {
+        display: block;
+        width: 100%;
+        padding: 11px 12px;
+      }
       .no-js .nav-links {
         flex-wrap: wrap;
+      }
+      .day-tabs,
+      .day-tab {
+        width: 100%;
       }
       .session-card {
         grid-template-columns: 1fr;
@@ -1155,6 +1185,45 @@
         grid-template-columns: repeat(2, minmax(0, 1fr));
       }
     }
+
+    @media (max-width: 480px) {
+      .container {
+        padding: 0 16px;
+      }
+      .js .nav-links {
+        padding: 10px 16px 16px;
+      }
+      .brand {
+        gap: 10px;
+      }
+      .brand-mark {
+        width: 38px;
+        height: 38px;
+        font-size: 0.85rem;
+      }
+      .brand-title {
+        font-size: 0.94rem;
+      }
+      .brand-subtitle {
+        font-size: 0.72rem;
+      }
+      .nav-toggle {
+        width: 38px;
+        height: 38px;
+      }
+      .hero-actions .btn,
+      .btn-map {
+        width: 100%;
+        justify-content: center;
+      }
+      .expert-top {
+        align-items: flex-start;
+      }
+      .expert-photo-wrap {
+        width: 64px;
+        height: 64px;
+      }
+    }
   </style>
 </head>
 <body>
@@ -1173,21 +1242,21 @@
         </span>
       </a>
 
-      <button
-        type="button"
-        class="nav-toggle"
-        aria-expanded="false"
-        aria-controls="primary-nav"
-        aria-label="Toggle navigation menu"
-      >
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
-          <line x1="3" y1="6" x2="21" y2="6"></line>
-          <line x1="3" y1="12" x2="21" y2="12"></line>
-          <line x1="3" y1="18" x2="21" y2="18"></line>
-        </svg>
-      </button>
-
       <nav aria-label="Primary Navigation">
+        <button
+          type="button"
+          class="nav-toggle"
+          aria-expanded="false"
+          aria-controls="primary-nav"
+          aria-label="Toggle navigation menu"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+
         <ul class="nav-links" id="primary-nav">
           <li><a href="#home">Home</a></li>
           <li><a href="#about">About</a></li>
@@ -1614,7 +1683,7 @@
           <article class="expert-card">
             <div class="expert-top">
               <div class="expert-photo-wrap">
-                <span class="expert-initials" aria-hidden="true">RP</span>
+                <img src="assets/expert-photos/rahul-pandey.png" alt="Rahul Pandey" loading="lazy" />
               </div>
               <div>
                 <h3 class="expert-name">Rahul Pandey</h3>
@@ -1630,7 +1699,7 @@
           <article class="expert-card">
             <div class="expert-top">
               <div class="expert-photo-wrap">
-                <span class="expert-initials" aria-hidden="true">GM</span>
+                <img src="assets/expert-photos/gauri-gandha-madan.jpg" alt="Ms Gauri Gandha Madan" loading="lazy" />
               </div>
               <div>
                 <h3 class="expert-name">Ms Gauri Gandha Madan</h3>
@@ -1675,7 +1744,7 @@
               </div>
             </div>
             <div class="location-footer">
-              <a class="btn-map" href="https://maps.app.goo.gl/xsiUQZBtoC5frMsy7" target="_blank" rel="noopener noreferrer">
+              <a class="btn-map" href="https://www.google.com/maps/place/7PQQ%2BVQW,+Saurashtra+University+Campus,+Munjka,+Rajkot,+Gujarat+360005/@22.2898316,70.7387831,201m/data=!3m1!1e3!4m6!3m5!1s0x3959cbe0b4f8547f:0xfe8e52556f21608!8m2!3d22.2898316!4d70.7393814!16s%2Fg%2F11k4474qj1?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
                 Get Directions
               </a>
             </div>
@@ -1696,7 +1765,7 @@
               </div>
             </div>
             <div class="location-footer">
-              <a class="btn-map" href="https://maps.app.goo.gl/R4gTMP1aiEwefuYr8" target="_blank" rel="noopener noreferrer">
+              <a class="btn-map" href="https://www.google.com/maps/place/SU+Start-up+And+Entrepreneurship+Council+(SUSEC)/@22.2922929,70.7393092,806m/data=!3m1!1e3!4m6!3m5!1s0x3959cb31a96cadc5:0xa3fb392a580c9372!8m2!3d22.2922954!4d70.7407882!16s%2Fg%2F11s0wfx17n?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
                 Get Directions
               </a>
             </div>
@@ -1715,8 +1784,7 @@
               </div>
             </div>
             <div class="location-footer">
-              <span class="coords-pill">Coordinates: [Editable Placeholder]</span>
-              <a class="btn-map" href="https://www.google.com/maps/search/?api=1&amp;query=Saurashtra+University+Rajkot" target="_blank" rel="noopener noreferrer">
+              <a class="btn-map" href="https://www.google.com/maps/place/Osham+Parvat+Hostel/@22.2890459,70.7458349,462m/data=!3m1!1e3!4m6!3m5!1s0x3959cb9f7c0da881:0x77afbd7d305655fe!8m2!3d22.2896405!4d70.7468872!16s%2Fg%2F11t6z53l_q?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
                 Get Directions
               </a>
             </div>
@@ -1731,13 +1799,12 @@
                 </svg>
               </div>
               <div>
-                <h3 class="location-title">4. Food / Dining Area</h3>
-                <p class="location-desc">Campus dining space serving scheduled tea breaks and lunch for registered participants and mentors.</p>
+                <h3 class="location-title">4. Food/Lunch</h3>
+                <p class="location-desc">Designated dining area (Guest House) on campus serving scheduled tea breaks and lunch for registered participants and mentors.</p>
               </div>
             </div>
             <div class="location-footer">
-              <span class="coords-pill">Coordinates: [Editable Placeholder]</span>
-              <a class="btn-map" href="https://www.google.com/maps/search/?api=1&amp;query=Saurashtra+University+Rajkot" target="_blank" rel="noopener noreferrer">
+              <a class="btn-map" href="https://www.google.com/maps/place/32-B,+Saurashtra+University+Campus,+Munjka,+Rajkot,+Gujarat+360005/@22.2891084,70.742651,462m/data=!3m1!1e3!4m6!3m5!1s0x3959cbddb1058171:0x8d0c2fcac381c359!8m2!3d22.2882654!4d70.7431315!16s%2Fg%2F11f5r666dc?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
                 Get Directions
               </a>
             </div>
@@ -1777,7 +1844,7 @@
           <article class="info-card reveal">
             <h3>Food Arrangements</h3>
             <p>
-              Scheduled morning and afternoon Tea Breaks and Lunch Breaks are arranged daily at the designated Food / Dining Area as indicated in the official programme schedule.
+              Scheduled morning and afternoon Tea Breaks and Lunch Breaks are arranged daily at the designated Food/Lunch area (Guest House) as indicated in the official programme schedule.
             </p>
           </article>
 
@@ -1863,9 +1930,7 @@
         {
           name: 'Rahul Pandey',
           initials: 'RP',
-          // Uncomment and set path once photo is added to assets/expert-photos/:
-          // photo: 'assets/expert-photos/rahul-pandey.jpg',
-          photo: '',
+          photo: 'assets/expert-photos/rahul-pandey.png',
           designation: 'Entrepreneur, Educator, Startup Mentor & Business Strategist',
           organisation: 'Founder, Pulpy Dive & The Learners Guild (MoE & Govt. of NCT of Delhi Expert)',
           bio: 'With over 19 years of experience across consulting, corporate sales (including TCS and Reliance Broadcast), entrepreneurship, and higher education, Rahul works extensively with the Ministry of Education and the Government of NCT of Delhi as an Innovation and Design Thinking expert. An MBA graduate from Thunderbird School of Global Management, USA, he has mentored startups across agritech, education, food & beverages, and technology, and conducted sessions at IIMs, DTU, IIIT Delhi, NSUT, and the University of Delhi.'
@@ -1873,9 +1938,7 @@
         {
           name: 'Ms Gauri Gandha Madan',
           initials: 'GM',
-          // Uncomment and set path once photo is added to assets/expert-photos/:
-          // photo: 'assets/expert-photos/gauri-gandha-madan.jpg',
-          photo: '',
+          photo: 'assets/expert-photos/gauri-gandha-madan.jpg',
           designation: 'Training & Development Professional & Entrepreneurship Educator',
           organisation: 'Co-founder, Saṃvit',
           bio: 'An accomplished training and development professional, entrepreneurship educator, and co-founder of Saṃvit, a boutique management consultancy specialising in organisational performance with 20 years of experience. A Certified Trainer on Entrepreneurship and Certified Image Consultant & Soft Skills Trainer, she blends entrepreneurial expertise with IT systems thinking from corporate software testing roles at Xansa/Steria, Nucleus Software, and Smart Chip Limited, working with institutions such as Nehru World School, ICAI, and leading colleges.'
@@ -1892,8 +1955,8 @@
           id: 'event-venue',
           name: '1. Event Venue',
           description: 'Main auditorium / mentoring venue at Saurashtra University campus hosting the State Inauguration, workshops, and pitch presentations.',
-          coordinates: '', // e.g., '22.2901, 70.7423'
-          mapsUrl: 'https://maps.app.goo.gl/xsiUQZBtoC5frMsy7',
+          coordinates: '',
+          mapsUrl: 'https://www.google.com/maps/place/7PQQ%2BVQW,+Saurashtra+University+Campus,+Munjka,+Rajkot,+Gujarat+360005/@22.2898316,70.7387831,201m/data=!3m1!1e3!4m6!3m5!1s0x3959cbe0b4f8547f:0xfe8e52556f21608!8m2!3d22.2898316!4d70.7393814!16s%2Fg%2F11k4474qj1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D',
           icon: '<path d="M3 21h18"></path><path d="M5 21V7l7-4 7 4v14"></path><path d="M9 21v-6h6v6"></path>'
         },
         {
@@ -1901,23 +1964,23 @@
           name: '2. Incubation Centre',
           description: 'SU Start-up And Entrepreneurship Council (SUSEC), Dr. A PJ Abdul Kalam Vigyan Prayogalay, Saurashtra University Campus, Munjka, Rajkot, Gujarat 360005.',
           coordinates: '',
-          mapsUrl: 'https://maps.app.goo.gl/R4gTMP1aiEwefuYr8',
+          mapsUrl: 'https://www.google.com/maps/place/SU+Start-up+And+Entrepreneurship+Council+(SUSEC)/@22.2922929,70.7393092,806m/data=!3m1!1e3!4m6!3m5!1s0x3959cb31a96cadc5:0xa3fb392a580c9372!8m2!3d22.2922954!4d70.7407882!16s%2Fg%2F11s0wfx17n?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D',
           icon: '<path d="M9 18h6"></path><path d="M10 22h4"></path><path d="M12 2a7 7 0 0 0-4 12.7c.7.6 1 1.3 1 2.3h6c0-1 .3-1.7 1-2.3A7 7 0 0 0 12 2z"></path>'
         },
         {
           id: 'university-hostel',
           name: '3. University Hostel',
           description: 'Campus residential hostel facility designated for visiting school student teams and teacher mentors.',
-          coordinates: '', // e.g., '22.2889, 70.7402'
-          mapsUrl: '',
+          coordinates: '',
+          mapsUrl: 'https://www.google.com/maps/place/Osham+Parvat+Hostel/@22.2890459,70.7458349,462m/data=!3m1!1e3!4m6!3m5!1s0x3959cb9f7c0da881:0x77afbd7d305655fe!8m2!3d22.2896405!4d70.7468872!16s%2Fg%2F11t6z53l_q?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D',
           icon: '<path d="M3 10l9-7 9 7v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10z"></path><path d="M9 22V12h6v10"></path>'
         },
         {
           id: 'food-dining-area',
-          name: '4. Food / Dining Area',
-          description: 'Designated dining area on campus serving scheduled morning/afternoon tea breaks and lunch during all three days.',
-          coordinates: '', // e.g., '22.2910, 70.7415'
-          mapsUrl: '',
+          name: '4. Food/Lunch',
+          description: 'Designated dining area (Guest House) on campus serving scheduled morning/afternoon tea breaks and lunch during all three days.',
+          coordinates: '',
+          mapsUrl: 'https://www.google.com/maps/place/32-B,+Saurashtra+University+Campus,+Munjka,+Rajkot,+Gujarat+360005/@22.2891084,70.742651,462m/data=!3m1!1e3!4m6!3m5!1s0x3959cbddb1058171:0x8d0c2fcac381c359!8m2!3d22.2882654!4d70.7431315!16s%2Fg%2F11f5r666dc?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D',
           icon: '<path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line>'
         }
       ];
@@ -1983,12 +2046,9 @@
 
         grid.innerHTML = CAMPUS_LOCATIONS.map(function (loc) {
           const url = buildMapsUrl(loc);
-          let coordsHtml = '';
-          if (loc.coordinates && loc.coordinates.trim()) {
-            coordsHtml = '<span class="coords-pill">GPS: ' + escapeHtml(loc.coordinates.trim()) + '</span>';
-          } else if (!loc.mapsUrl || !loc.mapsUrl.trim()) {
-            coordsHtml = '<span class="coords-pill">Coordinates: [Editable Placeholder]</span>';
-          }
+          const coordsHtml = loc.coordinates && loc.coordinates.trim()
+            ? '<span class="coords-pill">GPS: ' + escapeHtml(loc.coordinates.trim()) + '</span>'
+            : '';
 
           return (
             '<article class="location-card" id="loc-' + escapeHtml(loc.id) + '">' +

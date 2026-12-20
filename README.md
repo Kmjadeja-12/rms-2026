@@ -19,6 +19,8 @@ rms/
 │   ├── susec-logo.png
 │   ├── susec-logo-footer.png
 │   └── expert-photos/
+│       ├── gauri-gandha-madan.jpg
+│       ├── rahul-pandey.png
 │       └── .gitkeep
 └── README.md
 ```
@@ -43,8 +45,8 @@ rms/
 2. Fill in the `coordinates` string (e.g., `'22.2901, 70.7423'`) or direct `mapsUrl` for:
    - Event Venue (verified Google Maps link included)
    - Incubation Centre (verified Google Maps link included)
-   - University Hostel
-   - Food / Dining Area
+   - University Hostel (verified Google Maps link included)
+   - Food/Lunch (Guest House) (verified Google Maps link included)
 
 ### 3. Official Website & Social Links
 1. Locate the `Official Information` list inside `<footer id="contact">` in `index.html`.
