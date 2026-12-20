@@ -175,7 +175,42 @@
     .header-inner > nav {
       display: flex;
       align-items: center;
+      gap: 10px;
       flex-shrink: 0;
+    }
+
+    .lang-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      height: 36px;
+      padding: 0 12px;
+      border-radius: 999px;
+      border: 1px solid var(--color-border-strong);
+      background: var(--color-surface);
+      color: var(--color-primary-dark);
+      font-family: inherit;
+      font-size: 0.84rem;
+      font-weight: 700;
+      cursor: pointer;
+      white-space: nowrap;
+      flex-shrink: 0;
+      transition: background-color var(--transition), border-color var(--transition), color var(--transition);
+    }
+
+    .lang-toggle:hover {
+      border-color: var(--color-primary);
+      background: var(--color-surface-alt);
+    }
+
+    .lang-toggle[aria-pressed="true"] {
+      background: var(--color-primary);
+      border-color: var(--color-primary);
+      color: #ffffff;
+    }
+
+    .no-js .lang-toggle {
+      display: none;
     }
 
     .brand-mark {
@@ -997,6 +1032,51 @@
     }
 
     /* ==========================================================================
+       RMS Guide QR Section
+       ========================================================================== */
+    .qr-card {
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: 28px;
+      box-shadow: var(--shadow-sm);
+      display: grid;
+      grid-template-columns: auto 1fr;
+      gap: 32px;
+      align-items: center;
+    }
+
+    .qr-image-frame {
+      background: #ffffff;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: 10px;
+      box-shadow: var(--shadow-sm);
+      max-width: 280px;
+      width: 100%;
+    }
+
+    .qr-image-frame img {
+      width: 100%;
+      height: auto;
+      border-radius: var(--radius-sm);
+    }
+
+    .qr-content {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .qr-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 6px;
+    }
+
+    /* ==========================================================================
        Footer & Contact
        ========================================================================== */
     .site-footer {
@@ -1178,8 +1258,22 @@
       .experts-grid,
       .locations-grid,
       .info-grid,
-      .footer-grid {
+      .footer-grid,
+      .qr-card {
         grid-template-columns: 1fr;
+      }
+      .qr-card {
+        padding: 20px;
+        gap: 20px;
+        justify-items: center;
+        text-align: center;
+      }
+      .qr-content {
+        align-items: center;
+      }
+      .qr-actions {
+        width: 100%;
+        justify-content: center;
       }
       .partners-grid {
         grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1211,8 +1305,14 @@
         width: 38px;
         height: 38px;
       }
+      .lang-toggle {
+        height: 38px;
+        padding: 0 10px;
+        font-size: 0.8rem;
+      }
       .hero-actions .btn,
-      .btn-map {
+      .btn-map,
+      .qr-actions .btn {
         width: 100%;
         justify-content: center;
       }
@@ -1243,6 +1343,31 @@
       </a>
 
       <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#experts">Experts</a></li>
+          <li><a href="#locations">Locations</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+
+        <button
+          type="button"
+          class="lang-toggle"
+          id="lang-toggle"
+          aria-pressed="false"
+          aria-label="Translate page to Gujarati"
+          title="Switch language between English and Gujarati"
+        >
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <line x1="2" y1="12" x2="22" y2="12"></line>
+            <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span class="lang-toggle-label">ગુજરાતી</span>
+        </button>
+
         <button
           type="button"
           class="nav-toggle"
@@ -1256,15 +1381,6 @@
             <line x1="3" y1="18" x2="21" y2="18"></line>
           </svg>
         </button>
-
-        <ul class="nav-links" id="primary-nav">
-          <li><a href="#home">Home</a></li>
-          <li><a href="#about">About</a></li>
-          <li><a href="#schedule">Schedule</a></li>
-          <li><a href="#experts">Experts</a></li>
-          <li><a href="#locations">Locations</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
       </nav>
     </div>
   </header>
@@ -1379,6 +1495,104 @@
               <img src="assets/susec-logo.png" alt="SUSEC – Saurashtra University Startup and Entrepreneurship Council" loading="lazy" />
             </div>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         F. Campus Location Guide – Explore Saurashtra University
+         ====================================================================== -->
+    <section class="section section-alt" id="locations">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Campus Navigation</span>
+          <h2 class="section-title">Explore Saurashtra University</h2>
+          <p class="section-desc" data-i18n-html="locationsDesc">
+            Key campus destinations for the Three-Day Regional Mentoring Session. Select <strong>Get Directions</strong> on any card to open navigation in Google Maps.
+          </p>
+        </div>
+
+        <!-- Populated from CAMPUS_LOCATIONS in JS; static HTML fallback included for no-JS -->
+        <div class="locations-grid" id="locations-grid">
+          <article class="location-card">
+            <div class="location-head">
+              <div class="location-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 21h18"></path>
+                  <path d="M5 21V7l7-4 7 4v14"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="location-title">1. Event Venue</h3>
+                <p class="location-desc">Main mentoring auditorium / hall at Saurashtra University campus hosting inauguration, workshops, and pitch presentations.</p>
+              </div>
+            </div>
+            <div class="location-footer">
+              <a class="btn-map" href="https://www.google.com/maps/place/7PQQ%2BVQW,+Saurashtra+University+Campus,+Munjka,+Rajkot,+Gujarat+360005/@22.2898316,70.7387831,201m/data=!3m1!1e3!4m6!3m5!1s0x3959cbe0b4f8547f:0xfe8e52556f21608!8m2!3d22.2898316!4d70.7393814!16s%2Fg%2F11k4474qj1?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
+                Get Directions
+              </a>
+            </div>
+          </article>
+
+          <article class="location-card">
+            <div class="location-head">
+              <div class="location-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 18h6"></path>
+                  <path d="M10 22h4"></path>
+                  <path d="M12 2a7 7 0 0 0-4 12.7c.7.6 1 1.3 1 2.3h6c0-1 .3-1.7 1-2.3A7 7 0 0 0 12 2z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="location-title">2. Incubation Centre</h3>
+                <p class="location-desc">SU Start-up And Entrepreneurship Council (SUSEC), Dr. A PJ Abdul Kalam Vigyan Prayogalay, Saurashtra University Campus, Munjka, Rajkot, Gujarat 360005.</p>
+              </div>
+            </div>
+            <div class="location-footer">
+              <a class="btn-map" href="https://www.google.com/maps/place/SU+Start-up+And+Entrepreneurship+Council+(SUSEC)/@22.2922929,70.7393092,806m/data=!3m1!1e3!4m6!3m5!1s0x3959cb31a96cadc5:0xa3fb392a580c9372!8m2!3d22.2922954!4d70.7407882!16s%2Fg%2F11s0wfx17n?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
+                Get Directions
+              </a>
+            </div>
+          </article>
+
+          <article class="location-card">
+            <div class="location-head">
+              <div class="location-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 10l9-7 9 7v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="location-title">3. University Hostel</h3>
+                <p class="location-desc">Designated campus residential accommodation area for outstation school teams and teacher mentors.</p>
+              </div>
+            </div>
+            <div class="location-footer">
+              <a class="btn-map" href="https://www.google.com/maps/place/Osham+Parvat+Hostel/@22.2890459,70.7458349,462m/data=!3m1!1e3!4m6!3m5!1s0x3959cb9f7c0da881:0x77afbd7d305655fe!8m2!3d22.2896405!4d70.7468872!16s%2Fg%2F11t6z53l_q?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
+                Get Directions
+              </a>
+            </div>
+          </article>
+
+          <article class="location-card">
+            <div class="location-head">
+              <div class="location-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                  <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="location-title">4. Food/Lunch</h3>
+                <p class="location-desc">Designated dining area (Guest House) on campus serving scheduled tea breaks and lunch for registered participants and mentors.</p>
+              </div>
+            </div>
+            <div class="location-footer">
+              <a class="btn-map" href="https://www.google.com/maps/place/32-B,+Saurashtra+University+Campus,+Munjka,+Rajkot,+Gujarat+360005/@22.2891084,70.742651,462m/data=!3m1!1e3!4m6!3m5!1s0x3959cbddb1058171:0x8d0c2fcac381c359!8m2!3d22.2882654!4d70.7431315!16s%2Fg%2F11f5r666dc?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
+                Get Directions
+              </a>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -1716,107 +1930,9 @@
     </section>
 
     <!-- ======================================================================
-         F. Campus Location Guide – Explore Saurashtra University
-         ====================================================================== -->
-    <section class="section section-alt" id="locations">
-      <div class="container">
-        <div class="section-header reveal">
-          <span class="section-kicker">Campus Navigation</span>
-          <h2 class="section-title">Explore Saurashtra University</h2>
-          <p class="section-desc">
-            Key campus destinations for the Three-Day Regional Mentoring Session. Select <strong>Get Directions</strong> on any card to open navigation in Google Maps.
-          </p>
-        </div>
-
-        <!-- Populated from CAMPUS_LOCATIONS in JS; static HTML fallback included for no-JS -->
-        <div class="locations-grid" id="locations-grid">
-          <article class="location-card">
-            <div class="location-head">
-              <div class="location-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 21h18"></path>
-                  <path d="M5 21V7l7-4 7 4v14"></path>
-                </svg>
-              </div>
-              <div>
-                <h3 class="location-title">1. Event Venue</h3>
-                <p class="location-desc">Main mentoring auditorium / hall at Saurashtra University campus hosting inauguration, workshops, and pitch presentations.</p>
-              </div>
-            </div>
-            <div class="location-footer">
-              <a class="btn-map" href="https://www.google.com/maps/place/7PQQ%2BVQW,+Saurashtra+University+Campus,+Munjka,+Rajkot,+Gujarat+360005/@22.2898316,70.7387831,201m/data=!3m1!1e3!4m6!3m5!1s0x3959cbe0b4f8547f:0xfe8e52556f21608!8m2!3d22.2898316!4d70.7393814!16s%2Fg%2F11k4474qj1?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
-                Get Directions
-              </a>
-            </div>
-          </article>
-
-          <article class="location-card">
-            <div class="location-head">
-              <div class="location-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M9 18h6"></path>
-                  <path d="M10 22h4"></path>
-                  <path d="M12 2a7 7 0 0 0-4 12.7c.7.6 1 1.3 1 2.3h6c0-1 .3-1.7 1-2.3A7 7 0 0 0 12 2z"></path>
-                </svg>
-              </div>
-              <div>
-                <h3 class="location-title">2. Incubation Centre</h3>
-                <p class="location-desc">SU Start-up And Entrepreneurship Council (SUSEC), Dr. A PJ Abdul Kalam Vigyan Prayogalay, Saurashtra University Campus, Munjka, Rajkot, Gujarat 360005.</p>
-              </div>
-            </div>
-            <div class="location-footer">
-              <a class="btn-map" href="https://www.google.com/maps/place/SU+Start-up+And+Entrepreneurship+Council+(SUSEC)/@22.2922929,70.7393092,806m/data=!3m1!1e3!4m6!3m5!1s0x3959cb31a96cadc5:0xa3fb392a580c9372!8m2!3d22.2922954!4d70.7407882!16s%2Fg%2F11s0wfx17n?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
-                Get Directions
-              </a>
-            </div>
-          </article>
-
-          <article class="location-card">
-            <div class="location-head">
-              <div class="location-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M3 10l9-7 9 7v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10z"></path>
-                </svg>
-              </div>
-              <div>
-                <h3 class="location-title">3. University Hostel</h3>
-                <p class="location-desc">Designated campus residential accommodation area for outstation school teams and teacher mentors.</p>
-              </div>
-            </div>
-            <div class="location-footer">
-              <a class="btn-map" href="https://www.google.com/maps/place/Osham+Parvat+Hostel/@22.2890459,70.7458349,462m/data=!3m1!1e3!4m6!3m5!1s0x3959cb9f7c0da881:0x77afbd7d305655fe!8m2!3d22.2896405!4d70.7468872!16s%2Fg%2F11t6z53l_q?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
-                Get Directions
-              </a>
-            </div>
-          </article>
-
-          <article class="location-card">
-            <div class="location-head">
-              <div class="location-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
-                  <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
-                </svg>
-              </div>
-              <div>
-                <h3 class="location-title">4. Food/Lunch</h3>
-                <p class="location-desc">Designated dining area (Guest House) on campus serving scheduled tea breaks and lunch for registered participants and mentors.</p>
-              </div>
-            </div>
-            <div class="location-footer">
-              <a class="btn-map" href="https://www.google.com/maps/place/32-B,+Saurashtra+University+Campus,+Munjka,+Rajkot,+Gujarat+360005/@22.2891084,70.742651,462m/data=!3m1!1e3!4m6!3m5!1s0x3959cbddb1058171:0x8d0c2fcac381c359!8m2!3d22.2882654!4d70.7431315!16s%2Fg%2F11f5r666dc?entry=ttu&amp;g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D" target="_blank" rel="noopener noreferrer">
-                Get Directions
-              </a>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
          G. Important Participant Information
          ====================================================================== -->
-    <section class="section" id="info">
+    <section class="section section-alt" id="info">
       <div class="container">
         <div class="section-header reveal">
           <span class="section-kicker">Participant Guidelines</span>
@@ -1829,7 +1945,7 @@
         <div class="info-grid">
           <article class="info-card reveal">
             <h3>Registration</h3>
-            <p>
+            <p data-i18n-html="infoReg">
               Registration &amp; Networking begins at <strong>09:00 A.M. on 21 December 2026</strong> at the Registration Desk. Participants are advised to arrive at least 15 minutes prior to check in before the State Inauguration at 09:30 A.M.
             </p>
           </article>
@@ -1850,7 +1966,7 @@
 
           <article class="info-card reveal">
             <h3>Event Timings</h3>
-            <p>
+            <p data-i18n-html="infoTimings">
               Sessions run from <strong>09:00 A.M. to 06:00 P.M.</strong> on Day 1 (including the campus Incubation Centre visit) and <strong>09:00 A.M. to 05:30 P.M.</strong> on Day 2 and Day 3.
             </p>
           </article>
@@ -1861,6 +1977,43 @@
               Student volunteers and SUSEC coordinators will be stationed at the Registration Desk and Event Venue throughout the programme to assist with directions, session logistics, and campus visits.
             </p>
           </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         RMS Guide QR Code
+         ====================================================================== -->
+    <section class="section" id="qr-guide">
+      <div class="container">
+        <div class="qr-card reveal">
+          <div class="qr-image-frame">
+            <img
+              src="assets/rms-guide-qr-card.png"
+              alt="RMS Guide QR Card – Three-Day Regional Mentoring Session on Innovation (21–23 December 2026)"
+              loading="lazy"
+            />
+          </div>
+          <div class="qr-content">
+            <span class="section-kicker">Quick Access</span>
+            <h2 class="section-title">RMS Guide QR Code</h2>
+            <p class="section-desc">
+              Scan this QR code to open the RMS 2026 Guide on your phone, or download the card to print and share with teachers, students, and coordinators.
+            </p>
+            <div class="qr-actions">
+              <a class="btn btn-primary" href="assets/rms-guide-qr-card.png" download="RMS_Guide_QR_Card.png">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                Download RMS Guide QR
+              </a>
+              <a class="btn btn-secondary" href="assets/rms-guide-qr-card.png" target="_blank" rel="noopener noreferrer">
+                Open Full Image
+              </a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -1878,7 +2031,7 @@
             <img src="assets/susec-logo-footer.png" alt="SUSEC – Saurashtra University Startup and Entrepreneurship Council" loading="lazy" />
           </div>
           <h2 class="footer-title">SUSEC – Saurashtra University Startup and Entrepreneurship Council</h2>
-          <p class="footer-text">
+          <p class="footer-text" data-i18n-html="footerAddr">
             Dr. A PJ Abdul Kalam Vigyan Prayogalay, Saurashtra University Campus, Munjka, Rajkot, Gujarat 360005<br />
             Host Institution for the Three-Day Regional Mentoring Session on Innovation for Teachers &amp; Students of Schools (21–23 December 2026).
           </p>
@@ -1900,8 +2053,6 @@
           <ul class="footer-list">
             <li>Event Dates: 21–23 December 2026</li>
             <li>Venue: Saurashtra University, Rajkot</li>
-            <!-- Organisers: Add verified official website or social media links below when available -->
-            <li>Official Website &amp; Social Links: To be updated by SUSEC</li>
           </ul>
         </div>
       </div>
@@ -1929,19 +2080,27 @@
       const EXPERTS_DATA = [
         {
           name: 'Rahul Pandey',
+          nameGu: 'રાહુલ પાંડે',
           initials: 'RP',
           photo: 'assets/expert-photos/rahul-pandey.png',
           designation: 'Entrepreneur, Educator, Startup Mentor & Business Strategist',
+          designationGu: 'ઉદ્યોગસાહસિક, શિક્ષક, સ્ટાર્ટઅપ માર્ગદર્શક અને બિઝનેસ વ્યૂહરચનાકાર',
           organisation: 'Founder, Pulpy Dive & The Learners Guild (MoE & Govt. of NCT of Delhi Expert)',
-          bio: 'With over 19 years of experience across consulting, corporate sales (including TCS and Reliance Broadcast), entrepreneurship, and higher education, Rahul works extensively with the Ministry of Education and the Government of NCT of Delhi as an Innovation and Design Thinking expert. An MBA graduate from Thunderbird School of Global Management, USA, he has mentored startups across agritech, education, food & beverages, and technology, and conducted sessions at IIMs, DTU, IIIT Delhi, NSUT, and the University of Delhi.'
+          organisationGu: 'સ્થાપક, પલ્પી ડાઇવ અને ધ લર્નર્સ ગિલ્ડ (શિક્ષણ મંત્રાલય અને દિલ્હી સરકારના તજજ્ઞ)',
+          bio: 'With over 19 years of experience across consulting, corporate sales (including TCS and Reliance Broadcast), entrepreneurship, and higher education, Rahul works extensively with the Ministry of Education and the Government of NCT of Delhi as an Innovation and Design Thinking expert. An MBA graduate from Thunderbird School of Global Management, USA, he has mentored startups across agritech, education, food & beverages, and technology, and conducted sessions at IIMs, DTU, IIIT Delhi, NSUT, and the University of Delhi.',
+          bioGu: 'કન્સલ્ટિંગ, કોર્પોરેટ સેલ્સ (TCS અને રિલાયન્સ બ્રોડકાસ્ટ સહિત), ઉદ્યોગસાહસિકતા અને ઉચ્ચ શિક્ષણ ક્ષેત્રે ૧૯ વર્ષથી વધુનો અનુભવ ધરાવતા રાહુલ શિક્ષણ મંત્રાલય અને દિલ્હી સરકાર સાથે ઇનોવેશન અને ડિઝાઇન થિંકિંગ તજજ્ઞ તરીકે વ્યાપક કાર્ય કરે છે. થંડરબર્ડ સ્કૂલ ઓફ ગ્લોબલ મેનેજમેન્ટ, USA ના MBA સ્નાતક તરીકે તેમણે એગ્રીટેક, શિક્ષણ, ફૂડ એન્ડ બેવરેજીસ અને ટેકનોલોજી ક્ષેત્રના સ્ટાર્ટઅપ્સને માર્ગદર્શન આપ્યું છે તથા IIMs, DTU, IIIT દિલ્હી, NSUT અને દિલ્હી યુનિવર્સિટી ખાતે સત્રોનું સંચાલન કર્યું છે.'
         },
         {
           name: 'Ms Gauri Gandha Madan',
+          nameGu: 'સુશ્રી ગૌરી ગંધા મદન',
           initials: 'GM',
           photo: 'assets/expert-photos/gauri-gandha-madan.jpg',
           designation: 'Training & Development Professional & Entrepreneurship Educator',
+          designationGu: 'તાલીમ અને વિકાસ તજજ્ઞ તથા ઉદ્યોગસાહસિકતા શિક્ષક',
           organisation: 'Co-founder, Saṃvit',
-          bio: 'An accomplished training and development professional, entrepreneurship educator, and co-founder of Saṃvit, a boutique management consultancy specialising in organisational performance with 20 years of experience. A Certified Trainer on Entrepreneurship and Certified Image Consultant & Soft Skills Trainer, she blends entrepreneurial expertise with IT systems thinking from corporate software testing roles at Xansa/Steria, Nucleus Software, and Smart Chip Limited, working with institutions such as Nehru World School, ICAI, and leading colleges.'
+          organisationGu: 'સહ-સ્થાપક, સંવિત્ (Saṃvit)',
+          bio: 'An accomplished training and development professional, entrepreneurship educator, and co-founder of Saṃvit, a boutique management consultancy specialising in organisational performance with 20 years of experience. A Certified Trainer on Entrepreneurship and Certified Image Consultant & Soft Skills Trainer, she blends entrepreneurial expertise with IT systems thinking from corporate software testing roles at Xansa/Steria, Nucleus Software, and Smart Chip Limited, working with institutions such as Nehru World School, ICAI, and leading colleges.',
+          bioGu: '૨૦ વર્ષના અનુભવ સાથે સંસ્થાકીય કાર્યક્ષમતા પર વિશેષતા ધરાવતી મેનેજમેન્ટ કન્સલ્ટન્સી "સંવિત્" ના સહ-સ્થાપક, તાલીમ અને વિકાસ નિષ્ણાત તથા ઉદ્યોગસાહસિકતા શિક્ષક છે. ઉદ્યોગસાહસિકતાના પ્રમાણિત ટ્રેનર અને સોફ્ટ સ્કિલ્સ ટ્રેનર તરીકે તેઓ Xansa/Steria, Nucleus Software અને Smart Chip Limited જેવી સંસ્થાઓમાં IT સિસ્ટમ્સ થિંકિંગના કોર્પોરેટ અનુભવને ઉદ્યોગસાહસિક કૌશલ્ય સાથે જોડે છે અને નહેરુ વર્લ્ડ સ્કૂલ, ICAI તથા અગ્રણી કોલેજો સાથે કાર્ય કરે છે.'
         }
       ];
 
@@ -1954,7 +2113,9 @@
         {
           id: 'event-venue',
           name: '1. Event Venue',
+          nameGu: '૧. કાર્યક્રમ સ્થળ',
           description: 'Main auditorium / mentoring venue at Saurashtra University campus hosting the State Inauguration, workshops, and pitch presentations.',
+          descriptionGu: 'સૌરાષ્ટ્ર યુનિવર્સિટી કેમ્પસમાં મુખ્ય ઓડિટોરિયમ / માર્ગદર્શન હોલ, જ્યાં રાજ્ય ઉદ્ઘાટન, કાર્યશાળાઓ અને પિચ પ્રસ્તુતિઓ યોજાશે.',
           coordinates: '',
           mapsUrl: 'https://www.google.com/maps/place/7PQQ%2BVQW,+Saurashtra+University+Campus,+Munjka,+Rajkot,+Gujarat+360005/@22.2898316,70.7387831,201m/data=!3m1!1e3!4m6!3m5!1s0x3959cbe0b4f8547f:0xfe8e52556f21608!8m2!3d22.2898316!4d70.7393814!16s%2Fg%2F11k4474qj1?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D',
           icon: '<path d="M3 21h18"></path><path d="M5 21V7l7-4 7 4v14"></path><path d="M9 21v-6h6v6"></path>'
@@ -1962,7 +2123,9 @@
         {
           id: 'incubation-centre',
           name: '2. Incubation Centre',
+          nameGu: '૨. ઇન્ક્યુબેશન સેન્ટર',
           description: 'SU Start-up And Entrepreneurship Council (SUSEC), Dr. A PJ Abdul Kalam Vigyan Prayogalay, Saurashtra University Campus, Munjka, Rajkot, Gujarat 360005.',
+          descriptionGu: 'SU સ્ટાર્ટ-અપ એન્ડ એન્ટરપ્રેન્યોરશિપ કાઉન્સિલ (SUSEC), ડૉ. એ. પી. જે. અબ્દુલ કલામ વિજ્ઞાન પ્રયોગશાળા, સૌરાષ્ટ્ર યુનિવર્સિટી કેમ્પસ, મુંજકા, રાજકોટ, ગુજરાત ૩૬૦૦૦૫.',
           coordinates: '',
           mapsUrl: 'https://www.google.com/maps/place/SU+Start-up+And+Entrepreneurship+Council+(SUSEC)/@22.2922929,70.7393092,806m/data=!3m1!1e3!4m6!3m5!1s0x3959cb31a96cadc5:0xa3fb392a580c9372!8m2!3d22.2922954!4d70.7407882!16s%2Fg%2F11s0wfx17n?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D',
           icon: '<path d="M9 18h6"></path><path d="M10 22h4"></path><path d="M12 2a7 7 0 0 0-4 12.7c.7.6 1 1.3 1 2.3h6c0-1 .3-1.7 1-2.3A7 7 0 0 0 12 2z"></path>'
@@ -1970,7 +2133,9 @@
         {
           id: 'university-hostel',
           name: '3. University Hostel',
+          nameGu: '૩. યુનિવર્સિટી હોસ્ટેલ',
           description: 'Campus residential hostel facility designated for visiting school student teams and teacher mentors.',
+          descriptionGu: 'બહારગામથી આવતી શાળાની વિદ્યાર્થી ટીમો અને શિક્ષક માર્ગદર્શકો માટે નિર્ધારિત કેમ્પસ હોસ્ટેલ સુવિધા.',
           coordinates: '',
           mapsUrl: 'https://www.google.com/maps/place/Osham+Parvat+Hostel/@22.2890459,70.7458349,462m/data=!3m1!1e3!4m6!3m5!1s0x3959cb9f7c0da881:0x77afbd7d305655fe!8m2!3d22.2896405!4d70.7468872!16s%2Fg%2F11t6z53l_q?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D',
           icon: '<path d="M3 10l9-7 9 7v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10z"></path><path d="M9 22V12h6v10"></path>'
@@ -1978,12 +2143,125 @@
         {
           id: 'food-dining-area',
           name: '4. Food/Lunch',
+          nameGu: '૪. ભોજન / લંચ',
           description: 'Designated dining area (Guest House) on campus serving scheduled morning/afternoon tea breaks and lunch during all three days.',
+          descriptionGu: 'ત્રણેય દિવસ દરમિયાન નિર્ધારિત સવાર-બપોરનો ચા વિરામ અને લંચ પીરસતું કેમ્પસ ભોજન સ્થળ (ગેસ્ટ હાઉસ).',
           coordinates: '',
           mapsUrl: 'https://www.google.com/maps/place/32-B,+Saurashtra+University+Campus,+Munjka,+Rajkot,+Gujarat+360005/@22.2891084,70.742651,462m/data=!3m1!1e3!4m6!3m5!1s0x3959cbddb1058171:0x8d0c2fcac381c359!8m2!3d22.2882654!4d70.7431315!16s%2Fg%2F11f5r666dc?entry=ttu&g_ep=EgoyMDI2MTIxNi4wIKXMDSoASAFQAw%3D%3D',
           icon: '<path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line>'
         }
       ];
+
+      let currentLang = 'en';
+
+      /* ----------------------------------------------------------------------
+         3. BILINGUAL (ENGLISH / GUJARATI) TRANSLATION MAPS
+         ---------------------------------------------------------------------- */
+      const GU_TEXT = {
+        'Skip to main content': 'મુખ્ય સામગ્રી પર જાઓ',
+        'Saurashtra University, Rajkot': 'સૌરાષ્ટ્ર યુનિવર્સિટી, રાજકોટ',
+        'Home': 'હોમ',
+        'About': 'માહિતી',
+        'Schedule': 'કાર્યક્રમ',
+        'Experts': 'તજજ્ઞો',
+        'Locations': 'સ્થળો',
+        'Contact': 'સંપર્ક',
+        'Regional Mentoring Session · Gujarat': 'પ્રાદેશિક માર્ગદર્શન સત્ર · ગુજરાત',
+        'Three-Day Regional Mentoring Session on Innovation for Teachers & Students of Schools': 'શાળાઓના શિક્ષકો અને વિદ્યાર્થીઓ માટે નવીનતા પર ત્રિ-દિવસીય પ્રાદેશિક માર્ગદર્શન સત્ર',
+        'An intensive three-day capacity-building and mentoring programme hosted at Saurashtra University, empowering school educators and student innovators to transform ideas into impactful prototypes and structured pitches.': 'સૌરાષ્ટ્ર યુનિવર્સિટી ખાતે આયોજિત ત્રિ-દિવસીય ક્ષમતા-નિર્માણ અને માર્ગદર્શન કાર્યક્રમ, જે શાળાના શિક્ષકો અને વિદ્યાર્થી નવપ્રવર્તકોને તેમના વિચારોને અસરકારક પ્રોટોટાઇપ અને સુવ્યવસ્થિત પ્રસ્તુતિ (પિચ)માં રૂપાંતરિત કરવા સક્ષમ બનાવે છે.',
+        'Explore Event Schedule': 'કાર્યક્રમની સમયસારણી જુઓ',
+        'Campus Directions': 'કેમ્પસ દિશા-નિર્દેશો',
+        'Event Dates': 'કાર્યક્રમની તારીખ',
+        '21–23 December 2026': '૨૧–૨૩ ડિસેમ્બર ૨૦૨૬',
+        'Venue': 'સ્થળ',
+        'Host Council': 'યજમાન પરિષદ',
+        'SUSEC – Saurashtra University Startup and Entrepreneurship Council': 'SUSEC – સૌરાષ્ટ્ર યુનિવર્સિટી સ્ટાર્ટઅપ એન્ડ એન્ટરપ્રેન્યોરશિપ કાઉન્સિલ',
+        'In Collaboration With': 'સહયોગથી',
+        'Campus Navigation': 'કેમ્પસ નેવિગેશન',
+        'Explore Saurashtra University': 'સૌરાષ્ટ્ર યુનિવર્સિટી પરિસર જુઓ',
+        'About the Session': 'સત્ર વિશે',
+        'Empowering School Innovators & Educators': 'શાળાના નવપ્રવર્તકો અને શિક્ષકોનું સશક્તિકરણ',
+        'Designed for teachers and students of schools, this three-day mentoring session guides teams step by step from identifying real-world problems to presenting viable prototypes and innovation pitches.': 'શાળાઓના શિક્ષકો અને વિદ્યાર્થીઓ માટે તૈયાર કરાયેલ આ ત્રિ-દિવસીય માર્ગદર્શન સત્ર ટીમોને વાસ્તવિક સમસ્યાઓ ઓળખવાથી લઈને વ્યવહારુ પ્રોટોટાઇપ અને નવીન વિચારોની પ્રસ્તુતિ સુધી તબક્કાવાર માર્ગદર્શન આપે છે.',
+        'Encourage School Innovation': 'શાળામાં નવીનતાને પ્રોત્સાહન',
+        'Cultivate a culture of curiosity, creativity, and structured problem-solving among school students and teacher mentors.': 'શાળાના વિદ્યાર્થીઓ અને શિક્ષક માર્ગદર્શકોમાં જિજ્ઞાસા, સર્જનાત્મકતા અને વ્યવસ્થિત સમસ્યા-નિવારણની સંસ્કૃતિ વિકસાવવી.',
+        'Develop & Refine Ideas': 'વિચારોનો વિકાસ અને સુધારણા',
+        'Guide participants through problem statement framing, customer discovery simulations, and filtering what to build.': 'સમસ્યાનું ચોક્કસ સ્વરૂપ ઘડવું, કસ્ટમર ડિસ્કવરી સિમ્યુલેશન અને શું બનાવવું તે નક્કી કરવા અંગે સહભાગીઓને માર્ગદર્શન.',
+        'Design Thinking, Prototyping & IP': 'ડિઝાઇન થિંકિંગ, પ્રોટોટાઇપિંગ અને IP',
+        'Introduce hands-on Build–Learn–Measure prototyping workflows alongside foundational concepts of patents and intellectual property.': 'પેટન્ટ અને બૌદ્ધિક સંપદા (IP) ના મૂળભૂત ખ્યાલો સાથે પ્રાયોગિક Build–Learn–Measure પ્રોટોટાઇપિંગ પ્રક્રિયાનો પરિચય.',
+        'Presentation & Pitching': 'પ્રસ્તુતિ અને પિચિંગ કૌશલ્ય',
+        'Strengthen financial framing, communication clarity, and pitch delivery through mentor-led clinics and structured feedback.': 'માર્ગદર્શક-આધારિત ક્લિનિક અને સુવ્યવસ્થિત પ્રતિસાદ દ્વારા નાણાકીય આયોજન, સ્પષ્ટ સંવાદ અને પિચ પ્રસ્તુતિને મજબૂત બનાવવી.',
+        'Official Programme': 'સત્તાવાર કાર્યક્રમ',
+        'Three-Day Event Schedule': 'ત્રિ-દિવસીય કાર્યક્રમ સમયસારણી',
+        'Select a day below to view exact session timings and topics for 21–23 December 2026.': '૨૧–૨૩ ડિસેમ્બર ૨૦૨૬ ના સત્રોના ચોક્કસ સમય અને વિષયો જોવા માટે નીચેનો દિવસ પસંદ કરો.',
+        'Day 1 – 21 December': 'દિવસ ૧ – ૨૧ ડિસેમ્બર',
+        'Registration, Design Thinking & Campus Visit': 'નોંધણી, ડિઝાઇન થિંકિંગ અને કેમ્પસ મુલાકાત',
+        'Day 2 – 22 December': 'દિવસ ૨ – ૨૨ ડિસેમ્બર',
+        'Prototyping, Intellectual Property & Financials': 'પ્રોટોટાઇપિંગ, બૌદ્ધિક સંપદા અને નાણાકીય આયોજન',
+        'Day 3 – 23 December': 'દિવસ ૩ – ૨૩ ડિસેમ્બર',
+        'Pitch Clinic, Mastery & Closing Ceremony': 'પિચ ક્લિનિક, પ્રસ્તુતિ અને સમાપન સમારોહ',
+        'Regular Session': 'નિયમિત સત્ર',
+        'Inauguration': 'ઉદ્ઘાટન',
+        'Tea Break': 'ચા વિરામ',
+        'Lunch Break': 'ભોજન વિરામ',
+        'Campus Visit': 'કેમ્પસ મુલાકાત',
+        'Closing Ceremony': 'સમાપન સમારોહ',
+        'Day 1 – 21 December 2026': 'દિવસ ૧ – ૨૧ ડિસેમ્બર ૨૦૨૬',
+        '11 Scheduled Items': '૧૧ નિર્ધારિત સત્રો',
+        'Day 2 – 22 December 2026': 'દિવસ ૨ – ૨૨ ડિસેમ્બર ૨૦૨૬',
+        'Day 3 – 23 December 2026': 'દિવસ ૩ – ૨૩ ડિસેમ્બર ૨૦૨૬',
+        '8 Scheduled Items': '૮ નિર્ધારિત સત્રો',
+        'Registration & Networking': 'નોંધણી અને નેટવર્કિંગ',
+        'State Inauguration': 'રાજ્ય ઉદ્ઘાટન સમારોહ',
+        'Design Thinking Foundations: Identifying Gaps in your Innovation Journey – 1': 'ડિઝાઇન થિંકિંગના પાયા: તમારી નવીનતાની યાત્રામાં રહેલી ખામીઓની ઓળખ – ૧',
+        'Fine tuning the problem Statement Case Study Approach and opportunity framing': 'સમસ્યા વિધાનને સુધારવું: કેસ સ્ટડી અભિગમ અને તકોનું ઘડતર',
+        'Customer Discovery Lab : Personas and Interview Simulation': 'કસ્ટમર ડિસ્કવરી લેબ: પર્સોના અને ઇન્ટરવ્યૂ સિમ્યુલેશન',
+        'Work on Idea /Many Ideas, One Solution: Filtering What to Build': 'વિચાર પર કાર્ય / અનેક વિચારો, એક ઉકેલ: શું બનાવવું તેની પસંદગી',
+        'Innovation Initiatives of DoSEL and PARAKH by NCERT': 'NCERT દ્વારા DoSEL અને PARAKH ની નવીન પહેલો',
+        'Innovation in Action - Visit to Incubation Centre/ Centre of Excellence (Within the campus)': 'ઇનોવેશન ઇન એક્શન - ઇન્ક્યુબેશન સેન્ટર / સેન્ટર ઓફ એક્સેલન્સની મુલાકાત (કેમ્પસની અંદર)',
+        'Day 1 Reflection & Alignment': 'દિવસ ૧ નું ચિંતન અને સંકલન',
+        'Build–Learn–Measure: Prototyping in Action': 'બિલ્ડ–લર્ન–મેઝર: પ્રાયોગિક પ્રોટોટાઇપિંગ',
+        'From Ideas to Prototype: What to build first': 'વિચારથી પ્રોટોટાઇપ સુધી: સૌપ્રથમ શું બનાવવું',
+        'Idea to Intellectual Property: The Role of Patents': 'વિચારથી બૌદ્ધિક સંપદા (IP) સુધી: પેટન્ટની ભૂમિકા',
+        'Presenting Innovative Idea with Financials': 'નાણાકીય વિગતો સાથે નવીન વિચારની પ્રસ્તુતિ',
+        'Day 2 Reflection & Alignment': 'દિવસ ૨ નું ચિંતન અને સંકલન',
+        'Prepare, Practice, Perform: Mentor-Led Pitch Clinic': 'તૈયારી, અભ્યાસ, પ્રસ્તુતિ: માર્ગદર્શક-આધારિત પિચ ક્લિનિક',
+        'Pitch Presentation Mastery: Assessments and Insightful Feedback': 'પિચ પ્રસ્તુતિ નિપુણતા: મૂલ્યાંકન અને ઊંડાણપૂર્વક પ્રતિસાદ',
+        'Closing Ceremony – Announcement of top 20 ideas Feedback & Takeaways': 'સમાપન સમારોહ – શ્રેષ્ઠ ૨૦ વિચારોની જાહેરાત, પ્રતિસાદ અને મુખ્ય શીખ',
+        'Resource Persons': 'તજજ્ઞ માર્ગદર્શકો',
+        'Experts & Mentors': 'તજજ્ઞો અને માર્ગદર્શકો',
+        'Meet the innovation educators, startup mentors, and design thinking practitioners guiding participants across the three-day session.': 'ત્રિ-દિવસીય સત્ર દરમિયાન સહભાગીઓને માર્ગદર્શન આપતા ઇનોવેશન શિક્ષકો, સ્ટાર્ટઅપ માર્ગદર્શકો અને ડિઝાઇન થિંકિંગ નિષ્ણાતોનો પરિચય મેળવો.',
+        'Participant Guidelines': 'સહભાગી માર્ગદર્શિકા',
+        'Important Participant Information': 'સહભાગીઓ માટે મહત્વપૂર્ણ માહિતી',
+        'Essential operational guidance to help school teams, teachers, and mentors navigate the three days smoothly.': 'શાળાની ટીમો, શિક્ષકો અને માર્ગદર્શકોને ત્રણેય દિવસ સરળતાથી માર્ગદર્શન મળી રહે તે માટેની જરૂરી વ્યવસ્થાપકીય સૂચનાઓ.',
+        'Registration': 'નોંધણી',
+        'Accommodation': 'રહેઠાણ વ્યવસ્થા',
+        'Campus hostel arrangements for eligible outstation participants are coordinated through the host institution. Specific check-in instructions are shared directly at the Registration Desk upon arrival.': 'બહારગામથી આવતા પાત્ર સહભાગીઓ માટે કેમ્પસ હોસ્ટેલની વ્યવસ્થા યજમાન સંસ્થા દ્વારા સંકલિત કરવામાં આવે છે. આગમન સમયે નોંધણી ડેસ્ક પર ચેક-ઇન અંગેની ચોક્કસ સૂચનાઓ આપવામાં આવશે.',
+        'Food Arrangements': 'ભોજન વ્યવસ્થા',
+        'Scheduled morning and afternoon Tea Breaks and Lunch Breaks are arranged daily at the designated Food/Lunch area (Guest House) as indicated in the official programme schedule.': 'સત્તાવાર કાર્યક્રમ સમયસારણી મુજબ દરરોજ સવાર-બપોરનો ચા વિરામ અને લંચ નિર્ધારિત ભોજન / લંચ સ્થળ (ગેસ્ટ હાઉસ) ખાતે ગોઠવવામાં આવે છે.',
+        'Event Timings': 'કાર્યક્રમનો સમય',
+        'Help & Assistance': 'મદદ અને સહાય',
+        'Student volunteers and SUSEC coordinators will be stationed at the Registration Desk and Event Venue throughout the programme to assist with directions, session logistics, and campus visits.': 'સમગ્ર કાર્યક્રમ દરમિયાન દિશા-નિર્દેશો, સત્ર વ્યવસ્થા અને કેમ્પસ મુલાકાતમાં સહાય માટે વિદ્યાર્થી સ્વયંસેવકો અને SUSEC સંયોજકો નોંધણી ડેસ્ક તથા કાર્યક્રમ સ્થળે ઉપસ્થિત રહેશે.',
+        'Quick Access': 'ઝડપી ઍક્સેસ',
+        'RMS Guide QR Code': 'RMS ગાઇડ QR કોડ',
+        'Scan this QR code to open the RMS 2026 Guide on your phone, or download the card to print and share with teachers, students, and coordinators.': 'તમારા ફોન પર RMS ૨૦૨૬ ગાઇડ ખોલવા માટે આ QR કોડ સ્કેન કરો, અથવા શિક્ષકો, વિદ્યાર્થીઓ અને સંયોજકો સાથે પ્રિન્ટ તથા શેર કરવા માટે કાર્ડ ડાઉનલોડ કરો.',
+        'Download RMS Guide QR': 'RMS ગાઇડ QR ડાઉનલોડ કરો',
+        'Open Full Image': 'પૂર્ણ છબી ખોલો',
+        'Quick Navigation': 'ઝડપી નેવિગેશન',
+        'About the Session': 'સત્ર વિશે',
+        'Three-Day Schedule': 'ત્રિ-દિવસીય સમયસારણી',
+        'Campus Location Guide': 'કેમ્પસ સ્થળ માર્ગદર્શિકા',
+        'Official Information': 'સત્તાવાર માહિતી',
+        'Event Dates: 21–23 December 2026': 'કાર્યક્રમની તારીખ: ૨૧–૨૩ ડિસેમ્બર ૨૦૨૬',
+        'Venue: Saurashtra University, Rajkot': 'સ્થળ: સૌરાષ્ટ્ર યુનિવર્સિટી, રાજકોટ',
+        '© 2026 SUSEC – Saurashtra University Startup and Entrepreneurship Council.': '© ૨૦૨૬ SUSEC – સૌરાષ્ટ્ર યુનિવર્સિટી સ્ટાર્ટઅપ એન્ડ એન્ટરપ્રેન્યોરશિપ કાઉન્સિલ.'
+      };
+
+      const GU_HTML = {
+        locationsDesc: 'ત્રિ-દિવસીય પ્રાદેશિક માર્ગદર્શન સત્ર માટેના મુખ્ય કેમ્પસ સ્થળો. Google Maps માં રસ્તો જોવા માટે કોઈપણ કાર્ડ પર <strong>દિશા મેળવો</strong> પસંદ કરો.',
+        infoReg: 'નોંધણી અને નેટવર્કિંગ <strong>૨૧ ડિસેમ્બર ૨૦૨૬ ના રોજ સવારે 09:00 A.M.</strong> થી નોંધણી ડેસ્ક પર શરૂ થશે. સહભાગીઓને સવારે 09:30 A.M. ના રાજ્ય ઉદ્ઘાટન પહેલાં ઓછામાં ઓછા ૧૫ મિનિટ અગાઉ પહોંચીને નોંધણી કરાવવા વિનંતી છે.',
+        infoTimings: 'સત્રો દિવસ ૧ ના રોજ <strong>09:00 A.M. થી 06:00 P.M.</strong> સુધી (કેમ્પસ ઇન્ક્યુબેશન સેન્ટરની મુલાકાત સહિત) અને દિવસ ૨ તથા દિવસ ૩ ના રોજ <strong>09:00 A.M. થી 05:30 P.M.</strong> સુધી ચાલશે.',
+        footerAddr: 'ડૉ. એ. પી. જે. અબ્દુલ કલામ વિજ્ઞાન પ્રયોગશાળા, સૌરાષ્ટ્ર યુનિવર્સિટી કેમ્પસ, મુંજકા, રાજકોટ, ગુજરાત ૩૬૦૦૦૫<br />શાળાઓના શિક્ષકો અને વિદ્યાર્થીઓ માટે નવીનતા પર ત્રિ-દિવસીય પ્રાદેશિક માર્ગદર્શન સત્ર (૨૧–૨૩ ડિસેમ્બર ૨૦૨૬) ની યજમાન સંસ્થા.'
+      };
 
       /* ----------------------------------------------------------------------
          Helper: Escape HTML safely
@@ -2000,13 +2278,19 @@
       /* ----------------------------------------------------------------------
          Render Experts from EXPERTS_DATA (with graceful photo fallback)
          ---------------------------------------------------------------------- */
-      function renderExperts() {
+      function renderExperts(lang) {
         const grid = document.getElementById('experts-grid');
         if (!grid) return;
+        const isGu = lang === 'gu';
 
         grid.innerHTML = EXPERTS_DATA.map(function (expert) {
+          const name = isGu && expert.nameGu ? expert.nameGu : expert.name;
+          const designation = isGu && expert.designationGu ? expert.designationGu : expert.designation;
+          const organisation = isGu && expert.organisationGu ? expert.organisationGu : expert.organisation;
+          const bio = isGu && expert.bioGu ? expert.bioGu : expert.bio;
+
           const photoHtml = expert.photo
-            ? '<img src="' + escapeHtml(expert.photo) + '" alt="' + escapeHtml(expert.name) + '" loading="lazy" onerror="this.style.display=\'none\'; this.nextElementSibling.style.display=\'block\';" />' +
+            ? '<img src="' + escapeHtml(expert.photo) + '" alt="' + escapeHtml(name) + '" loading="lazy" onerror="this.style.display=\'none\'; this.nextElementSibling.style.display=\'block\';" />' +
               '<span class="expert-initials" style="display:none;" aria-hidden="true">' + escapeHtml(expert.initials) + '</span>'
             : '<span class="expert-initials" aria-hidden="true">' + escapeHtml(expert.initials) + '</span>';
 
@@ -2015,12 +2299,12 @@
               '<div class="expert-top">' +
                 '<div class="expert-photo-wrap">' + photoHtml + '</div>' +
                 '<div>' +
-                  '<h3 class="expert-name">' + escapeHtml(expert.name) + '</h3>' +
-                  '<div class="expert-role">' + escapeHtml(expert.designation) + '</div>' +
-                  '<div class="expert-org">' + escapeHtml(expert.organisation) + '</div>' +
+                  '<h3 class="expert-name">' + escapeHtml(name) + '</h3>' +
+                  '<div class="expert-role">' + escapeHtml(designation) + '</div>' +
+                  '<div class="expert-org">' + escapeHtml(organisation) + '</div>' +
                 '</div>' +
               '</div>' +
-              '<p class="expert-bio">' + escapeHtml(expert.bio) + '</p>' +
+              '<p class="expert-bio">' + escapeHtml(bio) + '</p>' +
             '</article>'
           );
         }).join('');
@@ -2040,12 +2324,16 @@
         return 'https://www.google.com/maps/search/?api=1&query=Saurashtra+University+Rajkot';
       }
 
-      function renderLocations() {
+      function renderLocations(lang) {
         const grid = document.getElementById('locations-grid');
         if (!grid) return;
+        const isGu = lang === 'gu';
+        const btnLabel = isGu ? 'દિશા મેળવો' : 'Get Directions';
 
         grid.innerHTML = CAMPUS_LOCATIONS.map(function (loc) {
           const url = buildMapsUrl(loc);
+          const name = isGu && loc.nameGu ? loc.nameGu : loc.name;
+          const desc = isGu && loc.descriptionGu ? loc.descriptionGu : loc.description;
           const coordsHtml = loc.coordinates && loc.coordinates.trim()
             ? '<span class="coords-pill">GPS: ' + escapeHtml(loc.coordinates.trim()) + '</span>'
             : '';
@@ -2059,14 +2347,14 @@
                   '</svg>' +
                 '</div>' +
                 '<div>' +
-                  '<h3 class="location-title">' + escapeHtml(loc.name) + '</h3>' +
-                  '<p class="location-desc">' + escapeHtml(loc.description) + '</p>' +
+                  '<h3 class="location-title">' + escapeHtml(name) + '</h3>' +
+                  '<p class="location-desc">' + escapeHtml(desc) + '</p>' +
                 '</div>' +
               '</div>' +
               '<div class="location-footer">' +
                 coordsHtml +
-                '<a class="btn-map" href="' + escapeHtml(url) + '" target="_blank" rel="noopener noreferrer" aria-label="Get Directions to ' + escapeHtml(loc.name) + ' on Google Maps">' +
-                  'Get Directions' +
+                '<a class="btn-map" href="' + escapeHtml(url) + '" target="_blank" rel="noopener noreferrer" aria-label="' + escapeHtml(btnLabel + ' - ' + name) + '">' +
+                  btnLabel +
                   '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
                     '<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>' +
                     '<polyline points="15 3 21 3 21 9"></polyline>' +
@@ -2077,6 +2365,100 @@
             '</article>'
           );
         }).join('');
+      }
+
+      /* ----------------------------------------------------------------------
+         Full-Page Bilingual Language Switcher (English Default / Gujarati)
+         ---------------------------------------------------------------------- */
+      const cachedTextNodes = [];
+      let textCacheReady = false;
+
+      function collectTextNodes() {
+        if (textCacheReady) return;
+        const roots = [
+          document.querySelector('.skip-link'),
+          document.querySelector('.site-header'),
+          document.getElementById('main-content'),
+          document.getElementById('contact')
+        ];
+
+        roots.forEach(function (root) {
+          if (!root) return;
+          const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+            acceptNode: function (node) {
+              const parent = node.parentElement;
+              if (!parent) return NodeFilter.FILTER_REJECT;
+              if (parent.closest('#experts-grid, #locations-grid, #lang-toggle, [data-i18n-html], script, style, svg')) {
+                return NodeFilter.FILTER_REJECT;
+              }
+              return node.nodeValue.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+            }
+          });
+          let current;
+          while ((current = walker.nextNode())) {
+            const normalized = current.nodeValue.replace(/\s+/g, ' ').trim();
+            if (Object.prototype.hasOwnProperty.call(GU_TEXT, normalized)) {
+              cachedTextNodes.push({
+                node: current,
+                enRaw: current.nodeValue,
+                guText: GU_TEXT[normalized]
+              });
+            }
+          }
+        });
+        textCacheReady = true;
+      }
+
+      function applyLanguage(lang) {
+        currentLang = lang === 'gu' ? 'gu' : 'en';
+        const isGu = currentLang === 'gu';
+
+        collectTextNodes();
+
+        document.documentElement.lang = currentLang;
+        document.title = isGu
+          ? 'RMS 2026 | શાળાઓના શિક્ષકો અને વિદ્યાર્થીઓ માટે નવીનતા પર ત્રિ-દિવસીય પ્રાદેશિક માર્ગદર્શન સત્ર'
+          : 'RMS 2026 | Three-Day Regional Mentoring Session on Innovation – Saurashtra University';
+
+        cachedTextNodes.forEach(function (item) {
+          if (isGu) {
+            const leading = item.enRaw.match(/^\s*/)[0];
+            const trailing = item.enRaw.match(/\s*$/)[0];
+            item.node.nodeValue = leading + item.guText + trailing;
+          } else {
+            item.node.nodeValue = item.enRaw;
+          }
+        });
+
+        Array.prototype.slice.call(document.querySelectorAll('[data-i18n-html]')).forEach(function (el) {
+          if (!el.dataset.enHtml) {
+            el.dataset.enHtml = el.innerHTML;
+          }
+          const key = el.getAttribute('data-i18n-html');
+          el.innerHTML = isGu && GU_HTML[key] ? GU_HTML[key] : el.dataset.enHtml;
+        });
+
+        renderExperts(currentLang);
+        renderLocations(currentLang);
+
+        const langBtn = document.getElementById('lang-toggle');
+        if (langBtn) {
+          langBtn.setAttribute('aria-pressed', isGu ? 'true' : 'false');
+          langBtn.setAttribute('aria-label', isGu ? 'Switch language to English' : 'Translate page to Gujarati');
+          const labelSpan = langBtn.querySelector('.lang-toggle-label');
+          if (labelSpan) {
+            labelSpan.textContent = isGu ? 'English' : 'ગુજરાતી';
+          }
+        }
+      }
+
+      function initLanguageToggle() {
+        const langBtn = document.getElementById('lang-toggle');
+        if (!langBtn) return;
+
+        langBtn.addEventListener('click', function () {
+          applyLanguage(currentLang === 'en' ? 'gu' : 'en');
+        });
       }
 
       /* ----------------------------------------------------------------------
@@ -2184,10 +2566,11 @@
       }
 
       /* Initialize all components */
-      renderExperts();
-      renderLocations();
+      renderExperts(currentLang);
+      renderLocations(currentLang);
       initScheduleTabs();
       initNavigation();
+      initLanguageToggle();
       initRevealAnimations();
     })();
   </script>

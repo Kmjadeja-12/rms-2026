@@ -18,6 +18,7 @@ rms/
 │   ├── saurashtra-university-logo.png
 │   ├── susec-logo.png
 │   ├── susec-logo-footer.png
+│   ├── rms-guide-qr-card.png
 │   └── expert-photos/
 │       ├── gauri-gandha-madan.jpg
 │       ├── rahul-pandey.png
