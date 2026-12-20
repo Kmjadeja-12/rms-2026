@@ -1,0 +1,2135 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RMS 2026 | Three-Day Regional Mentoring Session on Innovation – Saurashtra University</title>
+  <meta name="description" content="Official event information portal for the Three-Day Regional Mentoring Session on Innovation for Teachers & Students of Schools (21–23 December 2026) at Saurashtra University, Rajkot." />
+  <script>
+    document.documentElement.classList.remove('no-js');
+    document.documentElement.classList.add('js');
+  </script>
+  <style>
+    /* ==========================================================================
+       Design Tokens (Inspired by Official RMS 2026 Banner: Royal Blue & Orange)
+       ========================================================================== */
+    :root {
+      --color-bg: #ffffff;
+      --color-surface: #f7f9fc;
+      --color-surface-alt: #eef3fa;
+      --color-border: #dbe3ef;
+      --color-border-strong: #c2cfe2;
+
+      --color-primary: #294682;        /* Official banner royal blue */
+      --color-primary-dark: #1d3361;
+      --color-primary-light: #3b5fa8;
+      --color-accent: #e85d24;         /* Official banner orange accent */
+      --color-accent-soft: #fff4ed;
+      --color-accent-border: #fbd5be;
+
+      --color-text: #152238;
+      --color-text-muted: #4b5a72;
+      --color-text-light: #64748b;
+
+      /* Session Type Accents */
+      --type-regular-bg: #eef3fa;
+      --type-regular-fg: #213b70;
+      --type-regular-border: #294682;
+
+      --type-inauguration-bg: #fef7e6;
+      --type-inauguration-fg: #92400e;
+      --type-inauguration-border: #d97706;
+
+      --type-tea-bg: #f1f5f9;
+      --type-tea-fg: #475569;
+      --type-tea-border: #94a3b8;
+
+      --type-lunch-bg: #fff4ed;
+      --type-lunch-fg: #b9380c;
+      --type-lunch-border: #e85d24;
+
+      --type-visit-bg: #ecfdf5;
+      --type-visit-fg: #0f6b56;
+      --type-visit-border: #0d9488;
+
+      --type-closing-bg: #eef2ff;
+      --type-closing-fg: #1d3361;
+      --type-closing-border: #1d3361;
+
+      --shadow-sm: 0 1px 3px rgba(21, 34, 56, 0.06), 0 1px 2px rgba(21, 34, 56, 0.04);
+      --shadow-md: 0 6px 18px rgba(21, 34, 56, 0.07);
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 14px;
+      --max-width: 1140px;
+      --header-height: 70px;
+      --transition: 0.22s ease;
+    }
+
+    /* ==========================================================================
+       Reset & Base
+       ========================================================================== */
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: calc(var(--header-height) + 16px);
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, "Roboto", "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--color-text);
+      background-color: var(--color-bg);
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    a {
+      color: var(--color-primary);
+      text-decoration: none;
+    }
+
+    a:focus-visible,
+    button:focus-visible {
+      outline: 3px solid var(--color-accent);
+      outline-offset: 2px;
+    }
+
+    h1, h2, h3, h4 {
+      margin: 0;
+      color: var(--color-text);
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      margin: 0;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--max-width);
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 0;
+      background: var(--color-primary);
+      color: #fff;
+      padding: 10px 16px;
+      z-index: 1000;
+      font-weight: 600;
+      border-radius: 0 0 var(--radius-sm) 0;
+    }
+
+    .skip-link:focus {
+      left: 0;
+    }
+
+    /* ==========================================================================
+       Header & Navigation
+       ========================================================================== */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.97);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--color-border);
+      min-height: var(--header-height);
+      display: flex;
+      align-items: center;
+    }
+
+    .header-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 10px 0;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--color-text);
+      flex-shrink: 0;
+    }
+
+    .brand-mark {
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-sm);
+      background: var(--color-primary);
+      color: #fff;
+      display: grid;
+      place-items: center;
+      font-weight: 700;
+      font-size: 0.92rem;
+      letter-spacing: 0.04em;
+      border-bottom: 3px solid var(--color-accent);
+      flex-shrink: 0;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--color-primary-dark);
+      line-height: 1.15;
+    }
+
+    .brand-subtitle {
+      font-size: 0.76rem;
+      color: var(--color-text-muted);
+      font-weight: 500;
+    }
+
+    .nav-toggle {
+      display: none;
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+      cursor: pointer;
+      color: var(--color-primary-dark);
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      display: inline-block;
+      padding: 8px 13px;
+      border-radius: var(--radius-sm);
+      font-size: 0.93rem;
+      font-weight: 600;
+      color: var(--color-text-muted);
+      transition: color var(--transition), background-color var(--transition);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active {
+      color: var(--color-primary);
+      background-color: var(--color-surface-alt);
+    }
+
+    /* ==========================================================================
+       Hero Section
+       ========================================================================== */
+    .hero {
+      padding: 32px 0 48px;
+      background: linear-gradient(180deg, var(--color-surface) 0%, #ffffff 100%);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .hero-banner-wrap {
+      background: #ffffff;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-lg);
+      padding: 10px;
+      box-shadow: var(--shadow-md);
+      margin-bottom: 28px;
+    }
+
+    .hero-banner-img {
+      width: 100%;
+      border-radius: var(--radius-md);
+      object-fit: contain;
+    }
+
+    .hero-content {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 28px;
+      align-items: center;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--color-accent-soft);
+      border: 1px solid var(--color-accent-border);
+      color: #b9380c;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 14px;
+    }
+
+    .hero-title {
+      font-size: clamp(1.6rem, 2.8vw, 2.25rem);
+      font-weight: 800;
+      color: var(--color-primary-dark);
+      margin-bottom: 14px;
+    }
+
+    .hero-subtitle {
+      font-size: 1.02rem;
+      color: var(--color-text-muted);
+      max-width: 64ch;
+      margin-bottom: 22px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 12px 22px;
+      border-radius: var(--radius-sm);
+      font-size: 0.95rem;
+      font-weight: 600;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background-color var(--transition), transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+    }
+
+    .btn-primary {
+      background: var(--color-primary);
+      color: #ffffff;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .btn-primary:hover {
+      background: var(--color-primary-dark);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .btn-secondary {
+      background: #ffffff;
+      color: var(--color-primary);
+      border-color: var(--color-border-strong);
+    }
+
+    .btn-secondary:hover {
+      background: var(--color-surface-alt);
+      border-color: var(--color-primary);
+    }
+
+    .hero-meta-card {
+      background: #ffffff;
+      border: 1px solid var(--color-border);
+      border-top: 4px solid var(--color-accent);
+      border-radius: var(--radius-md);
+      padding: 20px 22px;
+      box-shadow: var(--shadow-sm);
+      display: grid;
+      gap: 14px;
+    }
+
+    .meta-row {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .meta-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: var(--radius-sm);
+      background: var(--color-surface-alt);
+      color: var(--color-primary);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .meta-label {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--color-text-light);
+    }
+
+    .meta-value {
+      font-size: 0.97rem;
+      font-weight: 600;
+      color: var(--color-text);
+    }
+
+    /* Partner Logos Strip */
+    .partners-strip {
+      margin-top: 34px;
+      padding-top: 24px;
+      border-top: 1px solid var(--color-border);
+    }
+
+    .partners-label {
+      text-align: center;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--color-text-light);
+      margin-bottom: 16px;
+    }
+
+    .partners-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+      align-items: center;
+    }
+
+    .partner-logo-box {
+      background: #ffffff;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: border-color var(--transition), box-shadow var(--transition);
+    }
+
+    .partner-logo-box:hover {
+      border-color: var(--color-border-strong);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .partner-logo-box img {
+      max-height: 52px;
+      width: auto;
+      object-fit: contain;
+    }
+
+    /* ==========================================================================
+       Section Scaffolding
+       ========================================================================== */
+    .section {
+      padding: 64px 0;
+    }
+
+    .section-alt {
+      background: var(--color-surface);
+      border-top: 1px solid var(--color-border);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    .section-header {
+      max-width: 720px;
+      margin-bottom: 34px;
+    }
+
+    .section-kicker {
+      display: inline-block;
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.07em;
+      color: var(--color-accent);
+      margin-bottom: 6px;
+    }
+
+    .section-title {
+      font-size: clamp(1.45rem, 2.3vw, 1.95rem);
+      font-weight: 800;
+      color: var(--color-primary-dark);
+      margin-bottom: 10px;
+    }
+
+    .section-desc {
+      color: var(--color-text-muted);
+      font-size: 1rem;
+    }
+
+    /* ==========================================================================
+       About Section
+       ========================================================================== */
+    .about-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      transition: transform var(--transition), box-shadow var(--transition), border-color var(--transition);
+    }
+
+    .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--color-border-strong);
+    }
+
+    .about-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 34px;
+      height: 34px;
+      border-radius: var(--radius-sm);
+      background: var(--color-surface-alt);
+      color: var(--color-primary);
+      font-weight: 800;
+      font-size: 0.9rem;
+      margin-bottom: 14px;
+    }
+
+    .card h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      color: var(--color-primary-dark);
+    }
+
+    .card p {
+      font-size: 0.93rem;
+      color: var(--color-text-muted);
+    }
+
+    /* ==========================================================================
+       Schedule Section
+       ========================================================================== */
+    .schedule-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .day-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .day-tab {
+      appearance: none;
+      background: #ffffff;
+      border: 1px solid var(--color-border-strong);
+      border-radius: var(--radius-sm);
+      padding: 11px 18px;
+      font-family: inherit;
+      font-size: 0.94rem;
+      font-weight: 700;
+      color: var(--color-text-muted);
+      cursor: pointer;
+      transition: all var(--transition);
+      display: inline-flex;
+      flex-direction: column;
+      align-items: flex-start;
+      text-align: left;
+    }
+
+    .day-tab span {
+      font-size: 0.78rem;
+      font-weight: 500;
+      opacity: 0.85;
+    }
+
+    .day-tab:hover {
+      border-color: var(--color-primary);
+      color: var(--color-primary);
+      background: var(--color-surface-alt);
+    }
+
+    .day-tab[aria-selected="true"] {
+      background: var(--color-primary);
+      border-color: var(--color-primary);
+      color: #ffffff;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .day-tab[aria-selected="true"] span {
+      color: #dbeafe;
+    }
+
+    .schedule-legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 22px;
+    }
+
+    .legend-chip {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      border: 1px solid var(--color-border);
+      background: #ffffff;
+      color: var(--color-text-muted);
+    }
+
+    .legend-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+    }
+
+    .day-panel[hidden] {
+      display: none;
+    }
+
+    .no-js .day-tabs {
+      display: none;
+    }
+
+    .no-js .day-panel[hidden] {
+      display: block;
+      margin-top: 32px;
+    }
+
+    .day-panel-heading {
+      font-size: 1.15rem;
+      font-weight: 700;
+      color: var(--color-primary-dark);
+      margin-bottom: 14px;
+      padding-bottom: 8px;
+      border-bottom: 2px solid var(--color-border);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .timeline {
+      display: grid;
+      gap: 12px;
+    }
+
+    .session-card {
+      background: #ffffff;
+      border: 1px solid var(--color-border);
+      border-left: 4px solid var(--type-regular-border);
+      border-radius: var(--radius-md);
+      padding: 15px 18px;
+      display: grid;
+      grid-template-columns: 52px 210px 1fr auto;
+      gap: 14px;
+      align-items: center;
+      box-shadow: var(--shadow-sm);
+      transition: box-shadow var(--transition), border-color var(--transition);
+    }
+
+    .session-card:hover {
+      box-shadow: var(--shadow-md);
+    }
+
+    .session-card[data-type="inauguration"] {
+      border-left-color: var(--type-inauguration-border);
+      background: #fffdf7;
+    }
+
+    .session-card[data-type="tea"] {
+      border-left-color: var(--type-tea-border);
+      background: #fafbfd;
+    }
+
+    .session-card[data-type="lunch"] {
+      border-left-color: var(--type-lunch-border);
+      background: #fffaf7;
+    }
+
+    .session-card[data-type="visit"] {
+      border-left-color: var(--type-visit-border);
+      background: #f8fdfb;
+    }
+
+    .session-card[data-type="closing"] {
+      border-left-color: var(--type-closing-border);
+      background: #f7f9ff;
+    }
+
+    .session-sno {
+      width: 36px;
+      height: 36px;
+      border-radius: var(--radius-sm);
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      display: grid;
+      place-items: center;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: var(--color-text-muted);
+    }
+
+    .session-time {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--color-primary-dark);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .session-topic {
+      font-size: 0.98rem;
+      font-weight: 600;
+      color: var(--color-text);
+    }
+
+    .session-badge {
+      padding: 4px 11px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      white-space: nowrap;
+      justify-self: end;
+    }
+
+    .badge-regular { background: var(--type-regular-bg); color: var(--type-regular-fg); }
+    .badge-inauguration { background: var(--type-inauguration-bg); color: var(--type-inauguration-fg); }
+    .badge-tea { background: var(--type-tea-bg); color: var(--type-tea-fg); }
+    .badge-lunch { background: var(--type-lunch-bg); color: var(--type-lunch-fg); }
+    .badge-visit { background: var(--type-visit-bg); color: var(--type-visit-fg); }
+    .badge-closing { background: var(--type-closing-bg); color: var(--type-closing-fg); }
+
+    /* ==========================================================================
+       Experts & Mentors Section
+       ========================================================================== */
+    .experts-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 22px;
+    }
+
+    .expert-card {
+      background: #ffffff;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .expert-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .expert-card.is-placeholder {
+      border-style: dashed;
+      border-color: var(--color-border-strong);
+      background: var(--color-surface);
+    }
+
+    .expert-top {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .expert-photo-wrap {
+      width: 76px;
+      height: 76px;
+      border-radius: 50%;
+      overflow: hidden;
+      flex-shrink: 0;
+      border: 2px solid var(--color-border);
+      background: var(--color-surface-alt);
+      display: grid;
+      place-items: center;
+      position: relative;
+    }
+
+    .expert-photo-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .expert-initials {
+      font-weight: 800;
+      font-size: 1.25rem;
+      color: var(--color-primary);
+      letter-spacing: 0.03em;
+    }
+
+    .expert-name {
+      font-size: 1.12rem;
+      font-weight: 800;
+      color: var(--color-primary-dark);
+      margin-bottom: 3px;
+    }
+
+    .expert-role {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--color-accent);
+      margin-bottom: 2px;
+    }
+
+    .expert-org {
+      font-size: 0.85rem;
+      color: var(--color-text-muted);
+      font-weight: 500;
+    }
+
+    .expert-bio {
+      font-size: 0.92rem;
+      color: var(--color-text-muted);
+      line-height: 1.6;
+      flex-grow: 1;
+    }
+
+    .expert-meta-footer {
+      padding-top: 12px;
+      border-top: 1px solid var(--color-border);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .expertise-label {
+      font-size: 0.74rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--color-text-light);
+    }
+
+    .expertise-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tag {
+      font-size: 0.78rem;
+      font-weight: 600;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--color-surface-alt);
+      color: var(--color-primary-dark);
+    }
+
+    .placeholder-note {
+      font-size: 0.78rem;
+      color: var(--color-text-light);
+      background: #ffffff;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-sm);
+      padding: 6px 10px;
+    }
+
+    /* ==========================================================================
+       Campus Location Guide
+       ========================================================================== */
+    .locations-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 20px;
+    }
+
+    .location-card {
+      background: #ffffff;
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: 22px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+
+    .location-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+    }
+
+    .location-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+    }
+
+    .location-icon {
+      width: 42px;
+      height: 42px;
+      border-radius: var(--radius-sm);
+      background: var(--color-surface-alt);
+      color: var(--color-primary);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+
+    .location-title {
+      font-size: 1.08rem;
+      font-weight: 700;
+      color: var(--color-primary-dark);
+      margin-bottom: 4px;
+    }
+
+    .location-desc {
+      font-size: 0.92rem;
+      color: var(--color-text-muted);
+    }
+
+    .location-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding-top: 12px;
+      border-top: 1px solid var(--color-border);
+    }
+
+    .coords-pill {
+      font-size: 0.8rem;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      background: var(--color-surface);
+      border: 1px solid var(--color-border);
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      color: var(--color-text-muted);
+    }
+
+    .btn-map {
+      margin-left: auto;
+      padding: 8px 15px;
+      font-size: 0.88rem;
+      background: var(--color-primary);
+      color: #ffffff;
+      border-radius: var(--radius-sm);
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      transition: background-color var(--transition);
+    }
+
+    .btn-map:hover {
+      background: var(--color-primary-dark);
+    }
+
+    /* ==========================================================================
+       Participant Information Grid
+       ========================================================================== */
+    .info-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .info-card {
+      background: #ffffff;
+      border: 1px solid var(--color-border);
+      border-top: 3px solid var(--color-primary);
+      border-radius: var(--radius-md);
+      padding: 20px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .info-card h3 {
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--color-primary-dark);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .info-card p {
+      font-size: 0.92rem;
+      color: var(--color-text-muted);
+    }
+
+    /* ==========================================================================
+       Footer & Contact
+       ========================================================================== */
+    .site-footer {
+      background: var(--color-primary-dark);
+      color: #e2e8f0;
+      padding: 50px 0 28px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 28px;
+      padding-bottom: 32px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    }
+
+    .footer-logos {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 18px;
+      margin-bottom: 16px;
+    }
+
+    .footer-logos img {
+      height: 64px;
+      width: auto;
+      object-fit: contain;
+      background: transparent;
+    }
+
+    .footer-title {
+      color: #ffffff;
+      font-size: 1.1rem;
+      font-weight: 700;
+      margin-bottom: 10px;
+    }
+
+    .footer-text {
+      color: #cbd5e1;
+      font-size: 0.92rem;
+      line-height: 1.65;
+    }
+
+    .footer-list {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: grid;
+      gap: 8px;
+      font-size: 0.92rem;
+    }
+
+    .footer-list a {
+      color: #cbd5e1;
+      transition: color var(--transition);
+    }
+
+    .footer-list a:hover {
+      color: #ffffff;
+      text-decoration: underline;
+    }
+
+    .footer-bottom {
+      padding-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.84rem;
+      color: #94a3b8;
+    }
+
+    /* ==========================================================================
+       Subtle Entrance Animations (JS + Reduced Motion Safe)
+       ========================================================================== */
+    .js .reveal {
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+
+    .js .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+      .js .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+      .card, .btn, .expert-card, .location-card, .session-card, .day-tab {
+        transition: none;
+      }
+    }
+
+    /* ==========================================================================
+       Responsive Breakpoints
+       ========================================================================== */
+    @media (max-width: 980px) {
+      .hero-content {
+        grid-template-columns: 1fr;
+      }
+      .partners-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+      .about-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .experts-grid,
+      .info-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .footer-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .session-card {
+        grid-template-columns: 44px 180px 1fr auto;
+      }
+    }
+
+    @media (max-width: 720px) {
+      .js .nav-toggle {
+        display: inline-flex;
+      }
+      .js .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #ffffff;
+        border-bottom: 1px solid var(--color-border);
+        box-shadow: var(--shadow-md);
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px 20px 16px;
+        gap: 4px;
+      }
+      .js .nav-links.is-open {
+        display: flex;
+      }
+      .no-js .nav-links {
+        flex-wrap: wrap;
+      }
+      .session-card {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+      .session-sno {
+        display: none;
+      }
+      .session-badge {
+        justify-self: start;
+      }
+      .about-grid,
+      .experts-grid,
+      .locations-grid,
+      .info-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+      .partners-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- ========================================================================
+       A. Header and Navigation
+       ======================================================================== -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#home" aria-label="SUSEC RMS 2026 Home">
+        <span class="brand-mark" aria-hidden="true">RMS</span>
+        <span class="brand-text">
+          <span class="brand-title">SUSEC · RMS 2026</span>
+          <span class="brand-subtitle">Saurashtra University, Rajkot</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+        aria-label="Toggle navigation menu"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links" id="primary-nav">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#schedule">Schedule</a></li>
+          <li><a href="#experts">Experts</a></li>
+          <li><a href="#locations">Locations</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ======================================================================
+         B. Hero Section
+         ====================================================================== -->
+    <section class="hero" id="home">
+      <div class="container">
+        <div class="hero-banner-wrap reveal">
+          <img
+            src="assets/event-banner.png"
+            alt="Official event banner: Three-Day Regional Mentoring Session on Innovation For Teachers and Students of Schools, 21st to 23rd December 2026"
+            class="hero-banner-img"
+            width="1920"
+            height="484"
+          />
+        </div>
+
+        <div class="hero-content">
+          <div class="reveal">
+            <span class="hero-eyebrow">Regional Mentoring Session · Gujarat</span>
+            <h1 class="hero-title">
+              Three-Day Regional Mentoring Session on Innovation for Teachers &amp; Students of Schools
+            </h1>
+            <p class="hero-subtitle">
+              An intensive three-day capacity-building and mentoring programme hosted at Saurashtra University, empowering school educators and student innovators to transform ideas into impactful prototypes and structured pitches.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#schedule">
+                Explore Event Schedule
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </a>
+              <a class="btn btn-secondary" href="#locations">Campus Directions</a>
+            </div>
+          </div>
+
+          <aside class="hero-meta-card reveal" aria-label="Key Event Details">
+            <div class="meta-row">
+              <div class="meta-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+                  <line x1="16" y1="2" x2="16" y2="6"></line>
+                  <line x1="8" y1="2" x2="8" y2="6"></line>
+                  <line x1="3" y1="10" x2="21" y2="10"></line>
+                </svg>
+              </div>
+              <div>
+                <div class="meta-label">Event Dates</div>
+                <div class="meta-value">21–23 December 2026</div>
+              </div>
+            </div>
+
+            <div class="meta-row">
+              <div class="meta-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+              </div>
+              <div>
+                <div class="meta-label">Venue</div>
+                <div class="meta-value">Saurashtra University, Rajkot</div>
+              </div>
+            </div>
+
+            <div class="meta-row">
+              <div class="meta-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 21h18"></path>
+                  <path d="M5 21V7l7-4 7 4v14"></path>
+                  <path d="M9 21v-6h6v6"></path>
+                </svg>
+              </div>
+              <div>
+                <div class="meta-label">Host Council</div>
+                <div class="meta-value">SUSEC – Saurashtra University Startup and Entrepreneurship Council</div>
+              </div>
+            </div>
+          </aside>
+        </div>
+
+        <div class="partners-strip reveal" aria-label="Organising and Partner Institutions">
+          <div class="partners-label">In Collaboration With</div>
+          <div class="partners-grid">
+            <div class="partner-logo-box">
+              <img src="assets/aicte-logo.png" alt="All India Council for Technical Education (AICTE)" loading="lazy" />
+            </div>
+            <div class="partner-logo-box">
+              <img src="assets/innovation-cell-logo.png" alt="MoE's Innovation Cell, Government of India" loading="lazy" />
+            </div>
+            <div class="partner-logo-box">
+              <img src="assets/ncert-logo.png" alt="National Council of Educational Research and Training (NCERT)" loading="lazy" />
+            </div>
+            <div class="partner-logo-box">
+              <img src="assets/dosel-logo.png" alt="Department of School Education &amp; Literacy, Ministry of Education, Govt. of India" loading="lazy" />
+            </div>
+            <div class="partner-logo-box">
+              <img src="assets/school-innovation-council-logo.png" alt="School Innovation Council – An initiative of MoE's Innovation Cell" loading="lazy" />
+            </div>
+            <div class="partner-logo-box">
+              <img src="assets/wadhwani-foundation-logo.png" alt="Wadhwani Foundation" loading="lazy" />
+            </div>
+            <div class="partner-logo-box">
+              <img src="assets/saurashtra-university-logo.png" alt="Saurashtra University, Rajkot" loading="lazy" />
+            </div>
+            <div class="partner-logo-box">
+              <img src="assets/susec-logo.png" alt="SUSEC – Saurashtra University Startup and Entrepreneurship Council" loading="lazy" />
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         C. About the Event
+         ====================================================================== -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">About the Session</span>
+          <h2 class="section-title">Empowering School Innovators &amp; Educators</h2>
+          <p class="section-desc">
+            Designed for teachers and students of schools, this three-day mentoring session guides teams step by step from identifying real-world problems to presenting viable prototypes and innovation pitches.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="card reveal">
+            <div class="about-num">01</div>
+            <h3>Encourage School Innovation</h3>
+            <p>
+              Cultivate a culture of curiosity, creativity, and structured problem-solving among school students and teacher mentors.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="about-num">02</div>
+            <h3>Develop &amp; Refine Ideas</h3>
+            <p>
+              Guide participants through problem statement framing, customer discovery simulations, and filtering what to build.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="about-num">03</div>
+            <h3>Design Thinking, Prototyping &amp; IP</h3>
+            <p>
+              Introduce hands-on Build–Learn–Measure prototyping workflows alongside foundational concepts of patents and intellectual property.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="about-num">04</div>
+            <h3>Presentation &amp; Pitching</h3>
+            <p>
+              Strengthen financial framing, communication clarity, and pitch delivery through mentor-led clinics and structured feedback.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         D. Three-Day Event Schedule
+         ====================================================================== -->
+    <section class="section section-alt" id="schedule">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Official Programme</span>
+          <h2 class="section-title">Three-Day Event Schedule</h2>
+          <p class="section-desc">
+            Select a day below to view exact session timings and topics for 21–23 December 2026.
+          </p>
+        </div>
+
+        <div class="schedule-controls reveal">
+          <div class="day-tabs" role="tablist" aria-label="Event Days">
+            <button type="button" class="day-tab" role="tab" id="tab-day1" aria-selected="true" aria-controls="panel-day1" data-day="day1">
+              Day 1 – 21 December
+              <span>Registration, Design Thinking &amp; Campus Visit</span>
+            </button>
+            <button type="button" class="day-tab" role="tab" id="tab-day2" aria-selected="false" aria-controls="panel-day2" data-day="day2" tabindex="-1">
+              Day 2 – 22 December
+              <span>Prototyping, Intellectual Property &amp; Financials</span>
+            </button>
+            <button type="button" class="day-tab" role="tab" id="tab-day3" aria-selected="false" aria-controls="panel-day3" data-day="day3" tabindex="-1">
+              Day 3 – 23 December
+              <span>Pitch Clinic, Mastery &amp; Closing Ceremony</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="schedule-legend reveal" aria-label="Session Type Legend">
+          <span class="legend-chip"><span class="legend-dot" style="background: var(--type-regular-border)"></span>Regular Session</span>
+          <span class="legend-chip"><span class="legend-dot" style="background: var(--type-inauguration-border)"></span>Inauguration</span>
+          <span class="legend-chip"><span class="legend-dot" style="background: var(--type-tea-border)"></span>Tea Break</span>
+          <span class="legend-chip"><span class="legend-dot" style="background: var(--type-lunch-border)"></span>Lunch Break</span>
+          <span class="legend-chip"><span class="legend-dot" style="background: var(--type-visit-border)"></span>Campus Visit</span>
+          <span class="legend-chip"><span class="legend-dot" style="background: var(--type-closing-border)"></span>Closing Ceremony</span>
+        </div>
+
+        <!-- Day 1 Panel (Pre-rendered for non-JS accessibility & instant paint) -->
+        <div class="day-panel" id="panel-day1" role="tabpanel" aria-labelledby="tab-day1">
+          <div class="day-panel-heading">
+            <span>Day 1 – 21 December 2026</span>
+            <span>11 Scheduled Items</span>
+          </div>
+          <div class="timeline">
+            <article class="session-card" data-type="regular">
+              <div class="session-sno">1</div>
+              <div class="session-time">09:00 A.M - 09:30 A.M</div>
+              <div class="session-topic">Registration &amp; Networking</div>
+              <span class="session-badge badge-regular">Regular Session</span>
+            </article>
+            <article class="session-card" data-type="inauguration">
+              <div class="session-sno">2</div>
+              <div class="session-time">09:30 A.M - 10:00 A.M</div>
+              <div class="session-topic">State Inauguration</div>
+              <span class="session-badge badge-inauguration">Inauguration</span>
+            </article>
+            <article class="session-card" data-type="regular">
+              <div class="session-sno">3</div>
+              <div class="session-time">10:00 A.M - 11:30 A.M</div>
+              <div class="session-topic">Design Thinking Foundations: Identifying Gaps in your Innovation Journey – 1</div>
+              <span class="session-badge badge-regular">Regular Session</span>
+            </article>
+            <article class="session-card" data-type="tea">
+              <div class="session-sno">4</div>
+              <div class="session-time">11:30 A.M - 11:45 A.M</div>
+              <div class="session-topic">Tea Break</div>
+              <span class="session-badge badge-tea">Tea Break</span>
+            </article>
+            <article class="session-card" data-type="regular">
+              <div class="session-sno">5</div>
+              <div class="session-time">11:45 A.M - 01.00 P.M</div>
+              <div class="session-topic">Fine tuning the problem Statement Case Study Approach and opportunity framing</div>
+              <span class="session-badge badge-regular">Regular Session</span>
+            </article>
+            <article class="session-card" data-type="lunch">
+              <div class="session-sno">6</div>
+              <div class="session-time">01:00 P.M – 01:45 P.M</div>
+              <div class="session-topic">Lunch Break</div>
+              <span class="session-badge badge-lunch">Lunch Break</span>
+            </article>
+            <article class="session-card" data-type="regular">
+              <div class="session-sno">7</div>
+              <div class="session-time">01:45 P.M - 03:00 P.M</div>
+              <div class="session-topic">Customer Discovery Lab : Personas and Interview Simulation</div>
+              <span class="session-badge badge-regular">Regular Session</span>
+            </article>
+            <article class="session-card" data-type="tea">
+              <div class="session-sno">8</div>
+              <div class="session-time">03:00 P.M - 03:15 P.M</div>
+              <div class="session-topic">Tea Break</div>
+              <span class="session-badge badge-tea">Tea Break</span>
+            </article>
+            <article class="session-card" data-type="regular">
+              <div class="session-sno">9</div>
+              <div class="session-time">03:15 P.M - 04:15 P.M</div>
+              <div class="session-topic">Work on Idea /Many Ideas, One Solution: Filtering What to Build</div>
+              <span class="session-badge badge-regular">Regular Session</span>
+            </article>
+            <article class="session-card" data-type="regular">
+              <div class="session-sno">10</div>
+              <div class="session-time">04:15 P.M - 04.45 P.M</div>
+              <div class="session-topic">Innovation Initiatives of DoSEL and PARAKH by NCERT</div>
+              <span class="session-badge badge-regular">Regular Session</span>
+            </article>
+            <article class="session-card" data-type="visit">
+              <div class="session-sno">11</div>
+              <div class="session-time">05:00 P.M. - 06:00 P.M.</div>
+              <div class="session-topic">Innovation in Action - Visit to Incubation Centre/ Centre of Excellence (Within the campus)</div>
+              <span class="session-badge badge-visit">Campus Visit</span>
+            </article>
+          </div>
+        </div>
+
+        <!-- Day 2 Panel -->
+        <div class="day-panel" id="panel-day2" role="tabpanel" aria-labelledby="tab-day2" hidden>
+          <div class="day-panel-heading">
+            <span>Day 2 – 22 December 2026</span>
+            <span>8 Scheduled Items</span>
+          </div>
+          <div class="timeline">
+            <article class="session-card" data-type="regular">
+              <div class="session-sno">1</div>
+              <div class="session-time">09:00 A.M - 09:15 A.M</div>
+              <div class="session-topic">Day 1 Reflection &amp; Alignment</div>
+              <span class="session-badge badge-regular">Regular Session</span>
+            </article>
+            <article class="session-card" data-type="regular">
+              <div class="session-sno">2</div>
+              <div class="session-time">09:15 A.M - 11:15 A.M</div>
+              <div class="session-topic">Build–Learn–Measure: Prototyping in Action</div>
+              <span class="session-badge badge-regular">Regular Session</span>
+            </article>
+            <article class="session-card" data-type="tea">
+              <div class="session-sno">3</div>
+              <div class="session-time">11:15 A.M - 11:30 A.M</div>
+              <div class="session-topic">Tea Break</div>
+              <span class="session-badge badge-tea">Tea Break</span>
+            </article>
+            <article class="session-card" data-type="regular">
+              <div class="session-sno">4</div>
+              <div class="session-time">11:30 A.M - 01:00 P.M</div>
+              <div class="session-topic">From Ideas to Prototype: What to build first</div>
+              <span class="session-badge badge-regular">Regular Session</span>
+            </article>
+            <article class="session-card" data-type="lunch">
+              <div class="session-sno">5</div>
+              <div class="session-time">01:00 P.M - 02:00 P.M</div>
+              <div class="session-topic">Lunch Break</div>
+              <span class="session-badge badge-lunch">Lunch Break</span>
+            </article>
+            <article class="session-card" data-type="regular">
+              <div class="session-sno">6</div>
+              <div class="session-time">02:00 P.M - 03:00 P.M</div>
+              <div class="session-topic">Idea to Intellectual Property: The Role of Patents</div>
+              <span class="session-badge badge-regular">Regular Session</span>
+            </article>
+            <article class="session-card" data-type="tea">
+              <div class="session-sno">7</div>
+              <div class="session-time">03:00 P.M - 03:15 P.M</div>
+              <div class="session-topic">Tea Break</div>
+              <span class="session-badge badge-tea">Tea Break</span>
+            </article>
+            <article class="session-card" data-type="regular">
+              <div class="session-sno">8</div>
+              <div class="session-time">03:15 P.M - 05:30 P.M</div>
+              <div class="session-topic">Presenting Innovative Idea with Financials</div>
+              <span class="session-badge badge-regular">Regular Session</span>
+            </article>
+          </div>
+        </div>
+
+        <!-- Day 3 Panel -->
+        <div class="day-panel" id="panel-day3" role="tabpanel" aria-labelledby="tab-day3" hidden>
+          <div class="day-panel-heading">
+            <span>Day 3 – 23 December 2026</span>
+            <span>8 Scheduled Items</span>
+          </div>
+          <div class="timeline">
+            <article class="session-card" data-type="regular">
+              <div class="session-sno">1</div>
+              <div class="session-time">09:00 A.M - 09:15 A.M</div>
+              <div class="session-topic">Day 2 Reflection &amp; Alignment</div>
+              <span class="session-badge badge-regular">Regular Session</span>
+            </article>
+            <article class="session-card" data-type="regular">
+              <div class="session-sno">2</div>
+              <div class="session-time">09:15 A.M - 10:30 A.M</div>
+              <div class="session-topic">Prepare, Practice, Perform: Mentor-Led Pitch Clinic</div>
+              <span class="session-badge badge-regular">Regular Session</span>
+            </article>
+            <article class="session-card" data-type="tea">
+              <div class="session-sno">3</div>
+              <div class="session-time">10:30 A.M - 10:45 A.M</div>
+              <div class="session-topic">Tea Break</div>
+              <span class="session-badge badge-tea">Tea Break</span>
+            </article>
+            <article class="session-card" data-type="regular">
+              <div class="session-sno">4</div>
+              <div class="session-time">10:45 A.M - 1:00 P.M</div>
+              <div class="session-topic">Pitch Presentation Mastery: Assessments and Insightful Feedback</div>
+              <span class="session-badge badge-regular">Regular Session</span>
+            </article>
+            <article class="session-card" data-type="lunch">
+              <div class="session-sno">5</div>
+              <div class="session-time">01:00 P.M - 02:00 P.M</div>
+              <div class="session-topic">Lunch Break</div>
+              <span class="session-badge badge-lunch">Lunch Break</span>
+            </article>
+            <article class="session-card" data-type="regular">
+              <div class="session-sno">6</div>
+              <div class="session-time">02:00 P.M - 04:15 P.M</div>
+              <div class="session-topic">Pitch Presentation Mastery: Assessments and Insightful Feedback</div>
+              <span class="session-badge badge-regular">Regular Session</span>
+            </article>
+            <article class="session-card" data-type="tea">
+              <div class="session-sno">7</div>
+              <div class="session-time">04:15 P.M - 04:30 P.M</div>
+              <div class="session-topic">Tea Break</div>
+              <span class="session-badge badge-tea">Tea Break</span>
+            </article>
+            <article class="session-card" data-type="closing">
+              <div class="session-sno">8</div>
+              <div class="session-time">04:30 P.M - 05:30 P.M</div>
+              <div class="session-topic">Closing Ceremony – Announcement of top 20 ideas Feedback &amp; Takeaways</div>
+              <span class="session-badge badge-closing">Closing Ceremony</span>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         E. Experts and Mentors
+         ====================================================================== -->
+    <section class="section" id="experts">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Resource Persons</span>
+          <h2 class="section-title">Experts &amp; Mentors</h2>
+          <p class="section-desc">
+            Meet the innovation educators, startup mentors, and design thinking practitioners guiding participants across the three-day session.
+          </p>
+        </div>
+
+        <!-- Populated from EXPERTS_DATA in JS; static HTML fallback included inside for no-JS -->
+        <div class="experts-grid" id="experts-grid">
+          <article class="expert-card">
+            <div class="expert-top">
+              <div class="expert-photo-wrap">
+                <span class="expert-initials" aria-hidden="true">RP</span>
+              </div>
+              <div>
+                <h3 class="expert-name">Rahul Pandey</h3>
+                <div class="expert-role">Entrepreneur, Educator, Startup Mentor &amp; Business Strategist</div>
+                <div class="expert-org">Founder, Pulpy Dive &amp; The Learners Guild</div>
+              </div>
+            </div>
+            <p class="expert-bio">
+              With over 19 years of experience across consulting, corporate sales (including TCS and Reliance Broadcast), entrepreneurship, and higher education, Rahul works extensively with the Ministry of Education and Govt. of NCT of Delhi as an Innovation and Design Thinking expert. An MBA graduate from Thunderbird School of Global Management, USA, he has mentored startups across agritech, education, food &amp; beverages, and technology, and conducted workshops at IIMs, DTU, IIIT Delhi, NSUT, and University of Delhi.
+            </p>
+          </article>
+
+          <article class="expert-card">
+            <div class="expert-top">
+              <div class="expert-photo-wrap">
+                <span class="expert-initials" aria-hidden="true">GM</span>
+              </div>
+              <div>
+                <h3 class="expert-name">Ms Gauri Gandha Madan</h3>
+                <div class="expert-role">Training &amp; Development Professional &amp; Entrepreneurship Educator</div>
+                <div class="expert-org">Co-founder, Saṃvit</div>
+              </div>
+            </div>
+            <p class="expert-bio">
+              Co-founder of Saṃvit, a boutique management consultancy specialising in organisational performance with 20 years of experience. A Certified Trainer on Entrepreneurship and Certified Image Consultant &amp; Soft Skills Trainer, she blends entrepreneurial expertise with IT systems thinking from corporate roles at Xansa/Steria, Nucleus Software, and Smart Chip Limited, empowering thousands of learners across schools, colleges, ICAI, and corporate organisations.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         F. Campus Location Guide – Explore Saurashtra University
+         ====================================================================== -->
+    <section class="section section-alt" id="locations">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Campus Navigation</span>
+          <h2 class="section-title">Explore Saurashtra University</h2>
+          <p class="section-desc">
+            Key campus destinations for the Three-Day Regional Mentoring Session. Select <strong>Get Directions</strong> on any card to open navigation in Google Maps.
+          </p>
+        </div>
+
+        <!-- Populated from CAMPUS_LOCATIONS in JS; static HTML fallback included for no-JS -->
+        <div class="locations-grid" id="locations-grid">
+          <article class="location-card">
+            <div class="location-head">
+              <div class="location-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 21h18"></path>
+                  <path d="M5 21V7l7-4 7 4v14"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="location-title">1. Event Venue</h3>
+                <p class="location-desc">Main mentoring auditorium / hall at Saurashtra University campus hosting inauguration, workshops, and pitch presentations.</p>
+              </div>
+            </div>
+            <div class="location-footer">
+              <a class="btn-map" href="https://maps.app.goo.gl/xsiUQZBtoC5frMsy7" target="_blank" rel="noopener noreferrer">
+                Get Directions
+              </a>
+            </div>
+          </article>
+
+          <article class="location-card">
+            <div class="location-head">
+              <div class="location-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 18h6"></path>
+                  <path d="M10 22h4"></path>
+                  <path d="M12 2a7 7 0 0 0-4 12.7c.7.6 1 1.3 1 2.3h6c0-1 .3-1.7 1-2.3A7 7 0 0 0 12 2z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="location-title">2. Incubation Centre</h3>
+                <p class="location-desc">SU Start-up And Entrepreneurship Council (SUSEC), Dr. A PJ Abdul Kalam Vigyan Prayogalay, Saurashtra University Campus, Munjka, Rajkot, Gujarat 360005.</p>
+              </div>
+            </div>
+            <div class="location-footer">
+              <a class="btn-map" href="https://maps.app.goo.gl/R4gTMP1aiEwefuYr8" target="_blank" rel="noopener noreferrer">
+                Get Directions
+              </a>
+            </div>
+          </article>
+
+          <article class="location-card">
+            <div class="location-head">
+              <div class="location-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M3 10l9-7 9 7v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="location-title">3. University Hostel</h3>
+                <p class="location-desc">Designated campus residential accommodation area for outstation school teams and teacher mentors.</p>
+              </div>
+            </div>
+            <div class="location-footer">
+              <span class="coords-pill">Coordinates: [Editable Placeholder]</span>
+              <a class="btn-map" href="https://www.google.com/maps/search/?api=1&amp;query=Saurashtra+University+Rajkot" target="_blank" rel="noopener noreferrer">
+                Get Directions
+              </a>
+            </div>
+          </article>
+
+          <article class="location-card">
+            <div class="location-head">
+              <div class="location-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 8h1a4 4 0 0 1 0 8h-1"></path>
+                  <path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3 class="location-title">4. Food / Dining Area</h3>
+                <p class="location-desc">Campus dining space serving scheduled tea breaks and lunch for registered participants and mentors.</p>
+              </div>
+            </div>
+            <div class="location-footer">
+              <span class="coords-pill">Coordinates: [Editable Placeholder]</span>
+              <a class="btn-map" href="https://www.google.com/maps/search/?api=1&amp;query=Saurashtra+University+Rajkot" target="_blank" rel="noopener noreferrer">
+                Get Directions
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================
+         G. Important Participant Information
+         ====================================================================== -->
+    <section class="section" id="info">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">Participant Guidelines</span>
+          <h2 class="section-title">Important Participant Information</h2>
+          <p class="section-desc">
+            Essential operational guidance to help school teams, teachers, and mentors navigate the three days smoothly.
+          </p>
+        </div>
+
+        <div class="info-grid">
+          <article class="info-card reveal">
+            <h3>Registration</h3>
+            <p>
+              Registration &amp; Networking begins at <strong>09:00 A.M. on 21 December 2026</strong> at the Registration Desk. Participants are advised to arrive at least 15 minutes prior to check in before the State Inauguration at 09:30 A.M.
+            </p>
+          </article>
+
+          <article class="info-card reveal">
+            <h3>Accommodation</h3>
+            <p>
+              Campus hostel arrangements for eligible outstation participants are coordinated through the host institution. Specific check-in instructions are shared directly at the Registration Desk upon arrival.
+            </p>
+          </article>
+
+          <article class="info-card reveal">
+            <h3>Food Arrangements</h3>
+            <p>
+              Scheduled morning and afternoon Tea Breaks and Lunch Breaks are arranged daily at the designated Food / Dining Area as indicated in the official programme schedule.
+            </p>
+          </article>
+
+          <article class="info-card reveal">
+            <h3>Event Timings</h3>
+            <p>
+              Sessions run from <strong>09:00 A.M. to 06:00 P.M.</strong> on Day 1 (including the campus Incubation Centre visit) and <strong>09:00 A.M. to 05:30 P.M.</strong> on Day 2 and Day 3.
+            </p>
+          </article>
+
+          <article class="info-card reveal">
+            <h3>Help &amp; Assistance</h3>
+            <p>
+              Student volunteers and SUSEC coordinators will be stationed at the Registration Desk and Event Venue throughout the programme to assist with directions, session logistics, and campus visits.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ========================================================================
+       H. Contact and Footer
+       ======================================================================== -->
+  <footer class="site-footer" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-logos">
+            <img src="assets/saurashtra-university-logo.png" alt="Saurashtra University, Rajkot" loading="lazy" />
+            <img src="assets/susec-logo-footer.png" alt="SUSEC – Saurashtra University Startup and Entrepreneurship Council" loading="lazy" />
+          </div>
+          <h2 class="footer-title">SUSEC – Saurashtra University Startup and Entrepreneurship Council</h2>
+          <p class="footer-text">
+            Dr. A PJ Abdul Kalam Vigyan Prayogalay, Saurashtra University Campus, Munjka, Rajkot, Gujarat 360005<br />
+            Host Institution for the Three-Day Regional Mentoring Session on Innovation for Teachers &amp; Students of Schools (21–23 December 2026).
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Quick Navigation</h3>
+          <ul class="footer-list">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About the Session</a></li>
+            <li><a href="#schedule">Three-Day Schedule</a></li>
+            <li><a href="#experts">Experts &amp; Mentors</a></li>
+            <li><a href="#locations">Campus Location Guide</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-title">Official Information</h3>
+          <ul class="footer-list">
+            <li>Event Dates: 21–23 December 2026</li>
+            <li>Venue: Saurashtra University, Rajkot</li>
+            <!-- Organisers: Add verified official website or social media links below when available -->
+            <li>Official Website &amp; Social Links: To be updated by SUSEC</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 SUSEC – Saurashtra University Startup and Entrepreneurship Council.</span>
+        <span>Three-Day Regional Mentoring Session on Innovation for Teachers &amp; Students of Schools</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================================================================
+       Vanilla JavaScript (Progressive Enhancement & Editable Data Config)
+       ======================================================================== -->
+  <script>
+    (function () {
+      'use strict';
+
+      /* ----------------------------------------------------------------------
+         1. EDITABLE EXPERT DATA
+         To add a photo, place the image inside assets/expert-photos/ and set
+         the `photo` field (e.g. "assets/expert-photos/rahul-pandey.jpg").
+         Add or edit objects in this array to update the Experts & Mentors section.
+         ---------------------------------------------------------------------- */
+      const EXPERTS_DATA = [
+        {
+          name: 'Rahul Pandey',
+          initials: 'RP',
+          // Uncomment and set path once photo is added to assets/expert-photos/:
+          // photo: 'assets/expert-photos/rahul-pandey.jpg',
+          photo: '',
+          designation: 'Entrepreneur, Educator, Startup Mentor & Business Strategist',
+          organisation: 'Founder, Pulpy Dive & The Learners Guild (MoE & Govt. of NCT of Delhi Expert)',
+          bio: 'With over 19 years of experience across consulting, corporate sales (including TCS and Reliance Broadcast), entrepreneurship, and higher education, Rahul works extensively with the Ministry of Education and the Government of NCT of Delhi as an Innovation and Design Thinking expert. An MBA graduate from Thunderbird School of Global Management, USA, he has mentored startups across agritech, education, food & beverages, and technology, and conducted sessions at IIMs, DTU, IIIT Delhi, NSUT, and the University of Delhi.'
+        },
+        {
+          name: 'Ms Gauri Gandha Madan',
+          initials: 'GM',
+          // Uncomment and set path once photo is added to assets/expert-photos/:
+          // photo: 'assets/expert-photos/gauri-gandha-madan.jpg',
+          photo: '',
+          designation: 'Training & Development Professional & Entrepreneurship Educator',
+          organisation: 'Co-founder, Saṃvit',
+          bio: 'An accomplished training and development professional, entrepreneurship educator, and co-founder of Saṃvit, a boutique management consultancy specialising in organisational performance with 20 years of experience. A Certified Trainer on Entrepreneurship and Certified Image Consultant & Soft Skills Trainer, she blends entrepreneurial expertise with IT systems thinking from corporate software testing roles at Xansa/Steria, Nucleus Software, and Smart Chip Limited, working with institutions such as Nehru World School, ICAI, and leading colleges.'
+        }
+      ];
+
+      /* ----------------------------------------------------------------------
+         2. EDITABLE CAMPUS LOCATIONS DATA
+         Replace `coordinates` (e.g. "22.2901, 70.7423") or `mapsUrl` with the
+         exact verified Google Maps pin for each Saurashtra University destination.
+         ---------------------------------------------------------------------- */
+      const CAMPUS_LOCATIONS = [
+        {
+          id: 'event-venue',
+          name: '1. Event Venue',
+          description: 'Main auditorium / mentoring venue at Saurashtra University campus hosting the State Inauguration, workshops, and pitch presentations.',
+          coordinates: '', // e.g., '22.2901, 70.7423'
+          mapsUrl: 'https://maps.app.goo.gl/xsiUQZBtoC5frMsy7',
+          icon: '<path d="M3 21h18"></path><path d="M5 21V7l7-4 7 4v14"></path><path d="M9 21v-6h6v6"></path>'
+        },
+        {
+          id: 'incubation-centre',
+          name: '2. Incubation Centre',
+          description: 'SU Start-up And Entrepreneurship Council (SUSEC), Dr. A PJ Abdul Kalam Vigyan Prayogalay, Saurashtra University Campus, Munjka, Rajkot, Gujarat 360005.',
+          coordinates: '',
+          mapsUrl: 'https://maps.app.goo.gl/R4gTMP1aiEwefuYr8',
+          icon: '<path d="M9 18h6"></path><path d="M10 22h4"></path><path d="M12 2a7 7 0 0 0-4 12.7c.7.6 1 1.3 1 2.3h6c0-1 .3-1.7 1-2.3A7 7 0 0 0 12 2z"></path>'
+        },
+        {
+          id: 'university-hostel',
+          name: '3. University Hostel',
+          description: 'Campus residential hostel facility designated for visiting school student teams and teacher mentors.',
+          coordinates: '', // e.g., '22.2889, 70.7402'
+          mapsUrl: '',
+          icon: '<path d="M3 10l9-7 9 7v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V10z"></path><path d="M9 22V12h6v10"></path>'
+        },
+        {
+          id: 'food-dining-area',
+          name: '4. Food / Dining Area',
+          description: 'Designated dining area on campus serving scheduled morning/afternoon tea breaks and lunch during all three days.',
+          coordinates: '', // e.g., '22.2910, 70.7415'
+          mapsUrl: '',
+          icon: '<path d="M18 8h1a4 4 0 0 1 0 8h-1"></path><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"></path><line x1="6" y1="1" x2="6" y2="4"></line><line x1="10" y1="1" x2="10" y2="4"></line><line x1="14" y1="1" x2="14" y2="4"></line>'
+        }
+      ];
+
+      /* ----------------------------------------------------------------------
+         Helper: Escape HTML safely
+         ---------------------------------------------------------------------- */
+      function escapeHtml(str) {
+        return String(str)
+          .replace(/&/g, '&amp;')
+          .replace(/</g, '&lt;')
+          .replace(/>/g, '&gt;')
+          .replace(/"/g, '&quot;')
+          .replace(/'/g, '&#39;');
+      }
+
+      /* ----------------------------------------------------------------------
+         Render Experts from EXPERTS_DATA (with graceful photo fallback)
+         ---------------------------------------------------------------------- */
+      function renderExperts() {
+        const grid = document.getElementById('experts-grid');
+        if (!grid) return;
+
+        grid.innerHTML = EXPERTS_DATA.map(function (expert) {
+          const photoHtml = expert.photo
+            ? '<img src="' + escapeHtml(expert.photo) + '" alt="' + escapeHtml(expert.name) + '" loading="lazy" onerror="this.style.display=\'none\'; this.nextElementSibling.style.display=\'block\';" />' +
+              '<span class="expert-initials" style="display:none;" aria-hidden="true">' + escapeHtml(expert.initials) + '</span>'
+            : '<span class="expert-initials" aria-hidden="true">' + escapeHtml(expert.initials) + '</span>';
+
+          return (
+            '<article class="expert-card">' +
+              '<div class="expert-top">' +
+                '<div class="expert-photo-wrap">' + photoHtml + '</div>' +
+                '<div>' +
+                  '<h3 class="expert-name">' + escapeHtml(expert.name) + '</h3>' +
+                  '<div class="expert-role">' + escapeHtml(expert.designation) + '</div>' +
+                  '<div class="expert-org">' + escapeHtml(expert.organisation) + '</div>' +
+                '</div>' +
+              '</div>' +
+              '<p class="expert-bio">' + escapeHtml(expert.bio) + '</p>' +
+            '</article>'
+          );
+        }).join('');
+      }
+
+      /* ----------------------------------------------------------------------
+         Render Campus Locations from CAMPUS_LOCATIONS
+         ---------------------------------------------------------------------- */
+      function buildMapsUrl(loc) {
+        if (loc.mapsUrl && loc.mapsUrl.trim()) {
+          return loc.mapsUrl.trim();
+        }
+        if (loc.coordinates && loc.coordinates.trim()) {
+          return 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(loc.coordinates.trim());
+        }
+        // Fallback to Saurashtra University campus until exact pin coordinates are added
+        return 'https://www.google.com/maps/search/?api=1&query=Saurashtra+University+Rajkot';
+      }
+
+      function renderLocations() {
+        const grid = document.getElementById('locations-grid');
+        if (!grid) return;
+
+        grid.innerHTML = CAMPUS_LOCATIONS.map(function (loc) {
+          const url = buildMapsUrl(loc);
+          let coordsHtml = '';
+          if (loc.coordinates && loc.coordinates.trim()) {
+            coordsHtml = '<span class="coords-pill">GPS: ' + escapeHtml(loc.coordinates.trim()) + '</span>';
+          } else if (!loc.mapsUrl || !loc.mapsUrl.trim()) {
+            coordsHtml = '<span class="coords-pill">Coordinates: [Editable Placeholder]</span>';
+          }
+
+          return (
+            '<article class="location-card" id="loc-' + escapeHtml(loc.id) + '">' +
+              '<div class="location-head">' +
+                '<div class="location-icon" aria-hidden="true">' +
+                  '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">' +
+                    loc.icon +
+                  '</svg>' +
+                '</div>' +
+                '<div>' +
+                  '<h3 class="location-title">' + escapeHtml(loc.name) + '</h3>' +
+                  '<p class="location-desc">' + escapeHtml(loc.description) + '</p>' +
+                '</div>' +
+              '</div>' +
+              '<div class="location-footer">' +
+                coordsHtml +
+                '<a class="btn-map" href="' + escapeHtml(url) + '" target="_blank" rel="noopener noreferrer" aria-label="Get Directions to ' + escapeHtml(loc.name) + ' on Google Maps">' +
+                  'Get Directions' +
+                  '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' +
+                    '<path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>' +
+                    '<polyline points="15 3 21 3 21 9"></polyline>' +
+                    '<line x1="10" y1="14" x2="21" y2="3"></line>' +
+                  '</svg>' +
+                '</a>' +
+              '</div>' +
+            '</article>'
+          );
+        }).join('');
+      }
+
+      /* ----------------------------------------------------------------------
+         Schedule Tabs Interaction (Click + Keyboard Arrows)
+         ---------------------------------------------------------------------- */
+      function initScheduleTabs() {
+        const tabs = Array.prototype.slice.call(document.querySelectorAll('.day-tab'));
+        const panels = Array.prototype.slice.call(document.querySelectorAll('.day-panel'));
+        if (!tabs.length || !panels.length) return;
+
+        function activateTab(targetTab) {
+          const targetPanelId = targetTab.getAttribute('aria-controls');
+
+          tabs.forEach(function (tab) {
+            const isSelected = tab === targetTab;
+            tab.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+            tab.setAttribute('tabindex', isSelected ? '0' : '-1');
+          });
+
+          panels.forEach(function (panel) {
+            if (panel.id === targetPanelId) {
+              panel.removeAttribute('hidden');
+            } else {
+              panel.setAttribute('hidden', '');
+            }
+          });
+        }
+
+        tabs.forEach(function (tab, index) {
+          tab.addEventListener('click', function () {
+            activateTab(tab);
+          });
+
+          tab.addEventListener('keydown', function (e) {
+            let nextIndex = null;
+            if (e.key === 'ArrowRight') nextIndex = (index + 1) % tabs.length;
+            else if (e.key === 'ArrowLeft') nextIndex = (index - 1 + tabs.length) % tabs.length;
+            else if (e.key === 'Home') nextIndex = 0;
+            else if (e.key === 'End') nextIndex = tabs.length - 1;
+
+            if (nextIndex !== null) {
+              e.preventDefault();
+              tabs[nextIndex].focus();
+              activateTab(tabs[nextIndex]);
+            }
+          });
+        });
+      }
+
+      /* ----------------------------------------------------------------------
+         Mobile Navigation & Active Section Highlighting
+         ---------------------------------------------------------------------- */
+      function initNavigation() {
+        const toggleBtn = document.querySelector('.nav-toggle');
+        const navList = document.getElementById('primary-nav');
+        if (!toggleBtn || !navList) return;
+
+        const links = Array.prototype.slice.call(navList.querySelectorAll('a'));
+
+        function closeMenu() {
+          navList.classList.remove('is-open');
+          toggleBtn.setAttribute('aria-expanded', 'false');
+        }
+
+        toggleBtn.addEventListener('click', function () {
+          const expanded = toggleBtn.getAttribute('aria-expanded') === 'true';
+          toggleBtn.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+          navList.classList.toggle('is-open', !expanded);
+        });
+
+        links.forEach(function (link) {
+          link.addEventListener('click', closeMenu);
+        });
+
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') {
+            closeMenu();
+          }
+        });
+      }
+
+      /* ----------------------------------------------------------------------
+         Subtle Scroll Reveal (Respects prefers-reduced-motion)
+         ---------------------------------------------------------------------- */
+      function initRevealAnimations() {
+        const items = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
+        if (!items.length) return;
+
+        const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        if (prefersReduced || !('IntersectionObserver' in window)) {
+          items.forEach(function (el) { el.classList.add('is-visible'); });
+          return;
+        }
+
+        const observer = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              observer.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0.08, rootMargin: '0px 0px -20px 0px' });
+
+        items.forEach(function (el) { observer.observe(el); });
+      }
+
+      /* Initialize all components */
+      renderExperts();
+      renderLocations();
+      initScheduleTabs();
+      initNavigation();
+      initRevealAnimations();
+    })();
+  </script>
+</body>
+</html>
